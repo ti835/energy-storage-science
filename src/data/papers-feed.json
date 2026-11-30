@@ -1,98 +1,90 @@
 {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "papers": [
     {
-      "title": "Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learning",
+      "title": "New Axion-Induced Effects in Mechanical Quantum Sensors",
       "authors": [
-        "Yalin E. Sagduyu",
-        "Tugba Erpek"
+        "Louis Hamaide",
+        "Felix Yu"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-11-25",
-      "abstract": "End-to-end physical-layer learning replaces separate modulation, coding, and detection operations with an autoencoder (AE) that consists of a jointly trained encoder-decoder pair at the transmitter and the receiver. This paper studies AI-native communications with AEs and quantifies the sensitivity to training-test mismatch in channel models. Models trained only on an AWGN channel achieve low bit error rates (BERs) under matched conditions but degrade severely on Rayleigh fading with practical f",
+      "publishDate": "2026-11-27",
+      "abstract": "Axions and axion-like particles (ALPs) are well-motivated dark matter candidates which generically couple to CP-odd fermion spin and gauge field Lagrangian terms. Among these, we review how axion fermion couplings and the axion electric dipole moment coupling lead to observable effects in paramagnetic or ferromagnetic materials used in mechanical quantum sensors, which are less studied in this context. We show how these couplings create oscillating torques and forces on these sensors, and show h",
       "keywords": [],
-      "arxivId": "2611.34942v1",
+      "arxivId": "2611.37959v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "KEBBABS: Kilometric Enhanced Balloon-Baseline for Axion Birefringence Search",
+      "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
       "authors": [
-        "Tommaso Feri",
-        "Silvia Gasparotto"
+        "Manush Sanchela",
+        "Pritam Anand"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-11-25",
-      "abstract": "We propose a broadband search for ultralight axion dark matter through the rotation of laser polarization induced by the axion--photon coupling. Two stratospheric balloons flying at altitudes of 30--40 km form a free-space optical link. One balloon sends a linearly polarized beam to the other, which reflects it back to a polarimeter on the first balloon. The long physical baseline provides an alternative to the repeated reflections used in resonant optical cavities. We target axion masses in the",
+      "publishDate": "2026-11-27",
+      "abstract": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different granularities of calibration requirements for probabilistic forecasting models and analyze existing models through the lens of these requirements. We show that, while Adaptive Conformal Inference (ACI) meets the global calibration requirement, it satisfies the LCR only to a limited extent, particularly ",
       "keywords": [],
-      "arxivId": "2611.34927v1",
+      "arxivId": "2611.37953v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Magnons in solids with correlated atomic and nanoscale disorder",
+      "title": "Replica-based holographic measurement schemes for Rényi entanglement entropies on classical and quantum computers",
       "authors": [
-        "Alex Moorhouse",
-        "Joseph Barker",
-        "Michele Simoncelli"
+        "Thomas Barthel"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-11-25",
-      "abstract": "Atomic defects and disorder affect both the microscopic magnon excitations and the macroscopic physical properties of real-world magnetic materials. The rationalization of this relation has hitherto remained elusive, because of the intertwined challenges of simulating with quantum accuracy atomic- and nanoscale inhomogeneities and correlations, and their effect on the magnon spectral function determining observables such as spin stiffness. Here, we introduce a theoretical and computational frame",
+      "publishDate": "2026-11-27",
+      "abstract": "The multiscale entanglement renormalization ansatz (MERA) is believed to efficiently capture low-energy states of strongly correlated quantum many-body systems and can be implemented on quantum computers with a system-size independent number of qubits using tensor Trotterization. This work describes techniques for measuring bipartite Rényi entanglement entropies of MERA states on classical computers and quantum computers using the replica trick. The causal structure of MERA enables a holographic",
       "keywords": [],
-      "arxivId": "2611.34926v1",
+      "arxivId": "2611.37950v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Improving and Expanding Video Editing Capabilities Without Videos",
+      "title": "Mixed-valence fractional Chern insulators and fractionalized Fermi liquid in a topologically trivial band",
       "authors": [
-        "Ji Xie",
-        "Yanhao Jia",
-        "Xiangpeng Yang",
-        "Martin Q. Ma",
-        "Sihan Xu",
-        "Erik Cambria",
-        "Louis-Philippe Morency"
+        "Boran Zhou",
+        "Ya-Hui Zhang"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-11-25",
-      "abstract": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural chan",
+      "publishDate": "2026-11-27",
+      "abstract": "Fractional Chern insulators (FCIs) are topologically ordered states characterized by a fractionally quantized Hall conductivity and a finite bulk gap, conventionally realized in partially filled narrow Chern bands. In this work, we challenge this convention by considering a topologically trivial band at filling $ν=\\frac{1}{3}$. In the flat-band limit, we obtain an exact FCI ground state with $σ_{xy}=-\\frac{2e^2}{3h}$. By tuning the dispersion of the parent band, we identify a topological phase t",
       "keywords": [],
-      "arxivId": "2611.34941v1",
+      "arxivId": "2611.37958v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "LuxAvatar: Real-Time Relightable Head Avatars via Causal Neural Shading of 3D Intrinsic Proxies",
+      "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
       "authors": [
-        "Yipengjing Sun",
-        "Chenyang Wang",
-        "Boyao Zhou",
-        "Jiapeng Zhu",
-        "Ka Leong Cheng",
-        "Shengping Zhang"
+        "Anqi Li",
+        "Yijia Weng",
+        "Yang You",
+        "Yining Hong",
+        "Leonidas Guibas"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-11-25",
-      "abstract": "We present LuxAvatar, a feed-forward framework for real-time head avatar animation and relighting from a single portrait. To achieve both 3D controllability and complex facial light transport, we factorize avatar synthesis into an animatable 3D intrinsic Gaussian proxy and a causal autoregressive neural shader. This proxy disentangles canonical geometry and reflectance attributes, rapidly rasterizing deformed Gaussians into view- and motion-consistent PBR buffers. Conditioned on these buffers, o",
+      "publishDate": "2026-11-27",
+      "abstract": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require planning that is grounded in imagination: driven not only by the observed state, but also by beliefs about task-relevant unknowns. This leads to two challenges: identifying and representing the task-relevant unknowns among the unbounded possibilities of an open world and revising them from new observatio",
       "keywords": [],
-      "arxivId": "2611.34940v1",
+      "arxivId": "2611.37955v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "A Mesh for Every Moment",
+      "title": "TrackCast: Forecasting Object Motion as Full-Surface 3D Point Tracks",
       "authors": [
-        "Roy Or-El",
-        "Jeong Joon Park",
-        "Ira Kemelmacher-Shlizerman"
+        "Jacob Lin",
+        "Simon Weber",
+        "Ronald Clark"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-11-25",
-      "abstract": "We present MEMO (a Mesh for Every MOment), a method that reconstructs the geometry of complete dynamic scenes, captured by multiple synchronized cameras, and extracts a mesh at every frame. Existing dynamic Gaussian splatting methods either model appearance alone or target isolated objects segmented by foreground masks, and all of them recover meshes by TSDF fusion or Poisson reconstruction, whose fixed grids limit the detail they can capture. At the core of MEMO is a per-Gaussian motion model i",
+      "publishDate": "2026-11-27",
+      "abstract": "Anticipating how objects move is a fundamental capability of visual intelligence. Point tracks describe this motion independently of appearance, but most point-track forecasters either predict 2D trajectories of in-view pixels or lift those pixels to 3D with per-pixel depths. They track pixels, not objects, and therefore forecast only the visible part of an object's surface. We introduce the task of full-surface 3D point-track forecasting: predicting the future 3D tracks of every point on an obj",
       "keywords": [],
-      "arxivId": "2611.34939v1",
+      "arxivId": "2611.37954v1",
       "doi": "",
       "relevance": "medium"
     }
