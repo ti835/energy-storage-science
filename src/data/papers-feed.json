@@ -1,74 +1,100 @@
 {
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-04",
   "papers": [
     {
-      "title": "On Mode Stability via Seiberg-Witten Theory",
+      "title": "Hunt's hypothesis for subordinators between two powers and for independent sums",
       "authors": [
-        "Michele Giorgi",
-        "Alba Grassi"
+        "Wei Sun"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-01",
-      "abstract": "Recent developments in the study of black-hole perturbation theory through the Nekrasov-Shatashvili (NS) functions have uncovered symmetries that generate families of isospectral problems. These isospectralities provide new tools for the study of mode stability. In this paper, we apply this framework to scalar perturbations of five-dimensional de Sitter-Myers-Perry black holes and rotating topological stars. In the black hole setting this allows us to enlarge the region of parameter space in whi",
+      "publishDate": "2026-12-03",
+      "abstract": "Hu and Sun asked whether a driftless subordinator satisfies Hunt's hypothesis \\(\\HH\\) when its Lévy density lies between two prescribed powers near zero. For every \\(0&lt;α&lt;β&lt;1\\), we construct a counterexample with a smooth density that attains both orders, \\(x^{-1-α}\\) and \\(x^{-1-β}\\), along sequences tending to zero. The real part of its characteristic exponent grows at least as \\(|ξ|^α\\). To prove that \\(\\HH\\) fails, we exhibit a singular continuous probability measure of finite \\(1\\)-",
       "keywords": [],
-      "arxivId": "2612.02455v1",
+      "arxivId": "2612.04954v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Towards a quantum ruby lattice antiferromagnet",
+      "title": "Diagnosing dark energy in the post-DESI era: From effective dynamics to multi-probe consistency tests",
       "authors": [
-        "Pratyay Ghosh",
-        "Daniel Guterding",
-        "Akira Matsuo",
-        "Koichi Kindo",
-        "Taketo Nakatani",
-        "Chishiro Michioka",
-        "Harald O. Jeschke",
-        "Hiroaki Ueda"
+        "Xin Zhang"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-01",
-      "abstract": "The ruby lattice, an Archimedean tiling of triangles, squares, and hexagons, is predicted to host exotic phases such as quantum spin liquids, valence-bond crystals, and magnetization plateaus. Its topologically ordered phases have also made it prominent in the context of quantum computing. While some of us recently identified two chromium and iron fluorides as classical antiferromagnets on the ruby lattice, a quantum analogue has so far been missing. Here, we synthesize CsBaTi$_3$F$_{12}$, in wh",
+      "publishDate": "2026-12-03",
+      "abstract": "The recent baryon acoustic oscillation (BAO) measurements from the Dark Energy Spectroscopic Instrument (DESI) have sharpened one of the central questions in modern cosmology: whether cosmic acceleration is driven by a true cosmological constant or by new physics in the dark sector, gravity, or the early Universe. Although DESI BAO data alone remain broadly consistent with flat $Λ$CDM model, their combination with cosmic microwave background (CMB) and supernova observations shows a moderate pref",
       "keywords": [],
-      "arxivId": "2612.02449v1",
+      "arxivId": "2612.04947v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Exact virial relation linking kinetic correlation and total energy for approximate density functionals",
+      "title": "Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator",
       "authors": [
-        "Raina Y. Xu",
-        "Viktor N. Staroverov"
+        "Jian Wang",
+        "Lei Ye",
+        "Yefeng Yu",
+        "Yang Chen"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-01",
-      "abstract": "We show that the self-consistent total energy $E$ obtained with common density-functional approximations obeys the virial relation $T_{\\rm s}+T_{\\rm c}=-E$ for atoms and stationary molecular geometries in the complete-basis-set limit, as though the functional were exact. Here, $T_{\\rm s}$ is the noninteracting kinetic energy and $T_{\\rm c}$ is the kinetic correlation energy defined by the uniform-coordinate-scaling response of the correlation functional. Although approximate correlation function",
+      "publishDate": "2026-12-03",
+      "abstract": "An exact collision-invariant reduction of the full linearized Fokker--Planck operator is developed for collision dynamics in magnetically confined plasmas. In a Legendre--Laguerre spectral representation, the independently conserved particle numbers, total parallel momentum, and total energy are separated analytically from the relative flows, relative temperature perturbations, and higher-order velocity-space structures that undergo collisional relaxation. The resulting two-species formulation p",
       "keywords": [],
-      "arxivId": "2612.02427v1",
+      "arxivId": "2612.04933v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "GaussianDiT: 3D Gaussian Scene Generation with Spatial Latent Diffusion",
+      "title": "What to Cache for Consistent Autoregressive Video Generation",
       "authors": [
-        "Runyi Yang",
-        "Mengjiao Ma",
-        "Letian Shi",
-        "Deheng Zhang",
-        "Kanzhi Wu",
-        "Lei Sun",
-        "Luc Van Gool",
-        "Ajad Chhatkuli"
+        "Yishan Huang",
+        "Xiaoxi Liang",
+        "Haonan An",
+        "Jiasheng Zhang",
+        "Renlong Chen"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-01",
-      "abstract": "Structured latent diffusion can now generate high fidelity single 3D object Gaussians, while practical scene-level counterparts remain limited in scope and fidelity. We present GaussianDiT, a framework for fast generation of indoor 3D Gaussian scenes via diffusion. We first learn a compact and structured full scene Gaussian encoder by leveraging a pretrained 3DGS foundation model in our generative architecture. We thus construct the GaussianVAE with a hierarchical adaptive decoder that can produ",
+      "publishDate": "2026-12-03",
+      "abstract": "In autoregressive video generation, the historical key-value (KV) cache is crucial for long-term visual consistency, yet GPU memory and real-time constraints require it to remain bounded. Between the initial sink and recent window lies middle KV, which spans most of the history during long rollouts yet remains poorly understood, and is typically discarded or selected using online attention or similarity. Through extensive empirical analysis across diverse video generation backbones, we establish",
       "keywords": [],
-      "arxivId": "2612.02454v1",
+      "arxivId": "2612.04959v1",
+      "doi": "",
+      "relevance": "medium"
+    },
+    {
+      "title": "OWA-LAD: Open-World Agentic Component Modeling for Training-Free Logical Anomaly Detection",
+      "authors": [
+        "Chao Huang",
+        "Jinyi Xu",
+        "Peng Chen",
+        "Maodong Wu",
+        "Yunkang Cao",
+        "Li Shen",
+        "Wenqi Ren",
+        "Xiaochun Cao"
+      ],
+      "journal": "arXiv",
+      "publishDate": "2026-12-03",
+      "abstract": "Industrial anomaly detection requires identifying both structural defects and violations of product composition. Existing component-aware methods often rely on predefined vocabularies, mask annotations, or product-specific rules, hindering adaptation to new products. We propose OWA-LAD, an agentic open-world framework for training-free logical and structural anomaly detection. Given normal images of a new product, OWA-LAD autonomously discovers semantically meaningful fine-grained components and",
+      "keywords": [],
+      "arxivId": "2612.04956v1",
+      "doi": "",
+      "relevance": "medium"
+    },
+    {
+      "title": "The Corrected BMV Conjecture and Centrality in Finite von Neumann Algebras",
+      "authors": [
+        "Trung Hoa Dinh",
+        "Cong Trinh Le",
+        "Minh Toan HO"
+      ],
+      "journal": "arXiv",
+      "publishDate": "2026-12-03",
+      "abstract": "We prove the corrected Bessis--Moussa--Villani conjecture in finite von Neumann algebras with a faithful normal tracial state by constructing a positive planar measure for the second-order trace defect under spectral pinching. The construction uses the scalar Herglotz measures of Păunescu, Rădulescu and Thom, an atomic domination estimate and finite-spectrum approximation. For an arbitrary trace-preserving conditional expectation, we obtain a unique compactly supported signed planar measure whos",
+      "keywords": [],
+      "arxivId": "2612.04952v1",
       "doi": "",
       "relevance": "medium"
     }
   ],
-  "totalCount": 4
+  "totalCount": 6
 }
