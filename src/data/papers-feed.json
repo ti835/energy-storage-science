@@ -1,97 +1,94 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "papers": [
     {
-      "title": "Hunt's hypothesis for subordinators between two powers and for independent sums",
+      "title": "Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory",
       "authors": [
-        "Wei Sun"
+        "Gerald V. Dunne",
+        "Mustafa Türe",
+        "Mithat Ünsal"
       ],
       "journal": "arXiv",
       "publishDate": "2026-12-03",
-      "abstract": "Hu and Sun asked whether a driftless subordinator satisfies Hunt's hypothesis \\(\\HH\\) when its Lévy density lies between two prescribed powers near zero. For every \\(0&lt;α&lt;β&lt;1\\), we construct a counterexample with a smooth density that attains both orders, \\(x^{-1-α}\\) and \\(x^{-1-β}\\), along sequences tending to zero. The real part of its characteristic exponent grows at least as \\(|ξ|^α\\). To prove that \\(\\HH\\) fails, we exhibit a singular continuous probability measure of finite \\(1\\)-",
+      "abstract": "We show that for a multiwell quantum potential with $N$ different harmonic vacua, all nonperturbative effects can be decoded from perturbation theory by a simple and constructive algebraic procedure. Pairing $\\hbar$ with the energy and the moduli parameters associated with the locations of the vacua gives $N-1$ quantum Riemann bilinear identities. These identities imply that even though the actions of wells and barriers are quantum corrected at each perturbative order, their symplectic form is n",
       "keywords": [],
-      "arxivId": "2612.04954v1",
+      "arxivId": "2612.06313v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Diagnosing dark energy in the post-DESI era: From effective dynamics to multi-probe consistency tests",
+      "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
       "authors": [
-        "Xin Zhang"
+        "Zuhao Liu",
+        "Tolga Birdal"
       ],
       "journal": "arXiv",
       "publishDate": "2026-12-03",
-      "abstract": "The recent baryon acoustic oscillation (BAO) measurements from the Dark Energy Spectroscopic Instrument (DESI) have sharpened one of the central questions in modern cosmology: whether cosmic acceleration is driven by a true cosmological constant or by new physics in the dark sector, gravity, or the early Universe. Although DESI BAO data alone remain broadly consistent with flat $Λ$CDM model, their combination with cosmic microwave background (CMB) and supernova observations shows a moderate pref",
+      "abstract": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field grad",
       "keywords": [],
-      "arxivId": "2612.04947v1",
+      "arxivId": "2612.06306v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Exact collision-invariant reduction and semi-analytical propagation of the full linearized Fokker-Planck operator",
+      "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
       "authors": [
-        "Jian Wang",
-        "Lei Ye",
-        "Yefeng Yu",
-        "Yang Chen"
+        "S Abel",
+        "M Spannowsky",
+        "S Williams"
       ],
       "journal": "arXiv",
       "publishDate": "2026-12-03",
-      "abstract": "An exact collision-invariant reduction of the full linearized Fokker--Planck operator is developed for collision dynamics in magnetically confined plasmas. In a Legendre--Laguerre spectral representation, the independently conserved particle numbers, total parallel momentum, and total energy are separated analytically from the relative flows, relative temperature perturbations, and higher-order velocity-space structures that undergo collisional relaxation. The resulting two-species formulation p",
+      "abstract": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion re",
       "keywords": [],
-      "arxivId": "2612.04933v1",
+      "arxivId": "2612.06299v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "What to Cache for Consistent Autoregressive Video Generation",
+      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
       "authors": [
-        "Yishan Huang",
-        "Xiaoxi Liang",
-        "Haonan An",
-        "Jiasheng Zhang",
-        "Renlong Chen"
+        "Mian-Heng Shan",
+        "Cheng-De Fan",
+        "Cheng-Yu Yang",
+        "Cheng-Kuan Lin",
+        "Yu-Chee Tseng",
+        "Yu-Lun Liu"
       ],
       "journal": "arXiv",
       "publishDate": "2026-12-03",
-      "abstract": "In autoregressive video generation, the historical key-value (KV) cache is crucial for long-term visual consistency, yet GPU memory and real-time constraints require it to remain bounded. Between the initial sink and recent window lies middle KV, which spans most of the history during long rollouts yet remains poorly understood, and is typically discarded or selected using online attention or similarity. Through extensive empirical analysis across diverse video generation backbones, we establish",
+      "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framewo",
       "keywords": [],
-      "arxivId": "2612.04959v1",
+      "arxivId": "2612.06318v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "OWA-LAD: Open-World Agentic Component Modeling for Training-Free Logical Anomaly Detection",
+      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
       "authors": [
-        "Chao Huang",
-        "Jinyi Xu",
-        "Peng Chen",
-        "Maodong Wu",
-        "Yunkang Cao",
-        "Li Shen",
-        "Wenqi Ren",
-        "Xiaochun Cao"
+        "Ziyao Shangguan",
+        "Ann Song",
+        "Tesca Fitzgerald"
       ],
       "journal": "arXiv",
       "publishDate": "2026-12-03",
-      "abstract": "Industrial anomaly detection requires identifying both structural defects and violations of product composition. Existing component-aware methods often rely on predefined vocabularies, mask annotations, or product-specific rules, hindering adaptation to new products. We propose OWA-LAD, an agentic open-world framework for training-free logical and structural anomaly detection. Given normal images of a new product, OWA-LAD autonomously discovers semantically meaningful fine-grained components and",
+      "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure. To capture these patterns, we intr",
       "keywords": [],
-      "arxivId": "2612.04956v1",
+      "arxivId": "2612.06308v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "The Corrected BMV Conjecture and Centrality in Finite von Neumann Algebras",
+      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
       "authors": [
-        "Trung Hoa Dinh",
-        "Cong Trinh Le",
-        "Minh Toan HO"
+        "Ryo Sakai",
+        "Kohei Suzuki"
       ],
       "journal": "arXiv",
       "publishDate": "2026-12-03",
-      "abstract": "We prove the corrected Bessis--Moussa--Villani conjecture in finite von Neumann algebras with a faithful normal tracial state by constructing a positive planar measure for the second-order trace defect under spectral pinching. The construction uses the scalar Herglotz measures of Păunescu, Rădulescu and Thom, an atomic domination estimate and finite-spectrum approximation. For an arbitrary trace-preserving conditional expectation, we obtain a unique compactly supported signed planar measure whos",
+      "abstract": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which follows the singular value decomposition after each two-site gate, the TNRC with $χ\\geq 2$ is chaotic in",
       "keywords": [],
-      "arxivId": "2612.04952v1",
+      "arxivId": "2612.06309v1",
       "doi": "",
       "relevance": "medium"
     }
