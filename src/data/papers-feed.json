@@ -1,94 +1,102 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "papers": [
     {
-      "title": "Constructive Resurgence in Multi-well Systems: All Nonperturbative Physics from Perturbation Theory",
+      "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
       "authors": [
-        "Gerald V. Dunne",
-        "Mustafa Türe",
-        "Mithat Ünsal"
+        "Mary Gerhardinger",
+        "Tanvi Karwal",
+        "Justin Khoury",
+        "Meng-Xiang Lin",
+        "Jeremy Sakstein",
+        "Mark Trodden"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-03",
-      "abstract": "We show that for a multiwell quantum potential with $N$ different harmonic vacua, all nonperturbative effects can be decoded from perturbation theory by a simple and constructive algebraic procedure. Pairing $\\hbar$ with the energy and the moduli parameters associated with the locations of the vacua gives $N-1$ quantum Riemann bilinear identities. These identities imply that even though the actions of wells and barriers are quantum corrected at each perturbative order, their symplectic form is n",
-      "keywords": [],
-      "arxivId": "2612.06313v1",
+      "publishDate": "2026-12-04",
+      "abstract": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples ",
+      "keywords": [
+        "energy density"
+      ],
+      "arxivId": "2612.07982v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "DexNDF: Object-Aware Geometric Dexterous Hand Priors",
+      "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
       "authors": [
-        "Zuhao Liu",
-        "Tolga Birdal"
+        "Roopshree Banchode",
+        "Swayam Mohta",
+        "Raghunathan Ramakrishnan",
+        "Shampa Raghunathan"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-03",
-      "abstract": "Learning dexterous manipulation priors requires modeling object-dependent robot-hand configuration spaces from sparse demonstrations. We introduce DexNDF, a cross-embodiment, object-aware geometric neural distance field. We represent revolute joints on a product of circles via our TorusHand. Through embodiment-specific embeddings, object-aware grasp pooling, and negative sampling, we learn a shared conditional field, which is formulated as an energy-based model, that connects distance-field grad",
-      "keywords": [],
-      "arxivId": "2612.06306v1",
+      "publishDate": "2026-12-04",
+      "abstract": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised",
+      "keywords": [
+        "machine learning"
+      ],
+      "arxivId": "2612.07979v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "A tensor is all you need: resolving quantum field theory to four loops and beyond",
+      "title": "Integrable Landau--Zener Hamiltonians of Majorana fermions",
       "authors": [
-        "S Abel",
-        "M Spannowsky",
-        "S Williams"
+        "Bhavay Tyagi",
+        "Nikolai A. Sinitsyn"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-03",
-      "abstract": "We present tensor networks as a remarkably precise laboratory for studying quantum field theory, both within and beyond the perturbative regime. At weak coupling, we demonstrate that Hamiltonian simulation of elastic scattering in bi-scalar theories can recover dynamical observables that we compare with perturbation theory up to four-loop order. At strong coupling we find close agreement with the Padé approximant to better than a percent level, beyond the range where the fixed-order expansion re",
+      "publishDate": "2026-12-04",
+      "abstract": "We introduce a family of $N$ explicitly time-dependent integrable multistate Landau--Zener (MLZ) Hamiltonians, $H_1,\\ldots,H_N$. Physically, they describe a Majorana fermion interacting with $N$ charged fermions, with linearly time-dependent energy levels and additional Coulomb-like interactions. The model is a many-body system that has only linear time-dependent or constant parameters in all $N$ commuting Hamiltonians.",
       "keywords": [],
-      "arxivId": "2612.06299v1",
+      "arxivId": "2612.07973v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
       "authors": [
-        "Mian-Heng Shan",
-        "Cheng-De Fan",
-        "Cheng-Yu Yang",
-        "Cheng-Kuan Lin",
-        "Yu-Chee Tseng",
-        "Yu-Lun Liu"
+        "Jaden Park",
+        "Yiqun Mei",
+        "Yong Jae Lee",
+        "Shraman Pramanick"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-03",
-      "abstract": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framewo",
+      "publishDate": "2026-12-04",
+      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse fai",
       "keywords": [],
-      "arxivId": "2612.06318v1",
+      "arxivId": "2612.07980v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+      "title": "Rapid solidification of the mushy magma ocean traps water in the mantle and suppresses chemical fractionation",
       "authors": [
-        "Ziyao Shangguan",
-        "Ann Song",
-        "Tesca Fitzgerald"
+        "Yoshinori Miyazaki"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-03",
-      "abstract": "Existing approaches for failure prediction in vision-language-action models (VLAs) rely on information derived from policy inputs, outputs, and latent representations. However, the predictive value of relationships among internal signals, such as attention weights, value vectors, and hidden states, and their evolution during execution remains underexplored. We hypothesize that these patterns can support early and accurate prediction of a VLA's eventual failure. To capture these patterns, we intr",
+      "publishDate": "2026-12-04",
+      "abstract": "The solidification of a magma ocean often marks the final stage of planetary accretion, during which volatiles may outgas and the mantle chemically fractionate. In this study, a 1-D thermochemical model of a coupled atmosphere-magma ocean system is presented, with Gibbs energy minimization self-consistently providing the melt fraction, superadiabaticity, and melt-solid density contrast at every time step. The results highlight gravitational instability within the growing mushy layer as the leadi",
       "keywords": [],
-      "arxivId": "2612.06308v1",
+      "arxivId": "2612.07971v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Low-entanglement tensor-network reservoir computing with memory provided by width",
+      "title": "The 1:2:3 scaling relation for SOS level lines",
       "authors": [
-        "Ryo Sakai",
-        "Kohei Suzuki"
+        "Joseph Chen",
+        "Milind Hegde",
+        "Yujin H. Kim",
+        "Christian Serio"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-03",
-      "abstract": "We treat the simulation of a quantum reservoir by matrix product density operators at small bond dimension $χ$ as a reservoir in its own right, not as an approximation of the original quantum reservoir, and call it the tensor-network reservoir computer (TNRC). The quantum reservoir is an Ising chain that receives the input at one end. With the standard truncation of the singular values, which follows the singular value decomposition after each two-site gate, the TNRC with $χ\\geq 2$ is chaotic in",
-      "keywords": [],
-      "arxivId": "2612.06309v1",
+      "publishDate": "2026-12-04",
+      "abstract": "We study the $(2+1)$D Solid-on-Solid (SOS) model above a hard wall in a box of side length $L$ and zero boundary conditions. This is a classical integer-valued random surface model for the formation of crystals. The macroscopic geometry of the surface is described by $\\asymp \\log L$-many nested level lines, whose joint scaling limit features four flat facets and non-Gaussian fluctuations from these flat facets. We prove that the fluctuations of the level lines of the SOS model from their flat fa",
+      "keywords": [
+        "interface"
+      ],
+      "arxivId": "2612.07964v1",
       "doi": "",
       "relevance": "medium"
     }
