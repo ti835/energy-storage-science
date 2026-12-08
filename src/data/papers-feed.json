@@ -1,102 +1,104 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "papers": [
     {
-      "title": "Testing the Limits of Neutrino-Assisted Early Dark Energy",
+      "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
       "authors": [
-        "Mary Gerhardinger",
-        "Tanvi Karwal",
-        "Justin Khoury",
-        "Meng-Xiang Lin",
-        "Jeremy Sakstein",
-        "Mark Trodden"
+        "Nathan Steinle",
+        "Aaron Rossi",
+        "Pablo Misael Contreras Barron",
+        "Margherita Maria Ferrari",
+        "Samar Safi-Harb"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-04",
-      "abstract": "The Hubble tension may point to new physics around matter-radiation equality. Early Dark Energy (EDE) is a family of models which can relieve this tension through a scalar field that contributes $\\sim$10\\% of the total energy density around $z \\sim 3000$ and rapidly becomes negligible thereafter. Doing so, however, requires tuning the field's initial conditions so that it becomes dynamical at this epoch and demands an unnaturally small scalar mass. We study a variant in which the scalar couples ",
-      "keywords": [
-        "energy density"
-      ],
-      "arxivId": "2612.07982v1",
-      "doi": "",
-      "relevance": "medium"
-    },
-    {
-      "title": "Transfer learning of superhard to flexible wide band gap inorganic materials",
-      "authors": [
-        "Roopshree Banchode",
-        "Swayam Mohta",
-        "Raghunathan Ramakrishnan",
-        "Shampa Raghunathan"
-      ],
-      "journal": "arXiv",
-      "publishDate": "2026-12-04",
-      "abstract": "Wide band gap (WBG) and emerging ultra-wide band gap (UWBG) semiconductors are transforming modern power electronics by surpassing the silicon limit. Potential candidate search is time-consuming and computationally demanding. The matminer library, a reliable source for data mining and feature engineering for materials informatics, was made compatible for transfer learning (TL) framework. Our matminerTL model was developed using a dense feed-forward deep neural network trained via an unsupervised",
-      "keywords": [
-        "machine learning"
-      ],
-      "arxivId": "2612.07979v1",
-      "doi": "",
-      "relevance": "medium"
-    },
-    {
-      "title": "Integrable Landau--Zener Hamiltonians of Majorana fermions",
-      "authors": [
-        "Bhavay Tyagi",
-        "Nikolai A. Sinitsyn"
-      ],
-      "journal": "arXiv",
-      "publishDate": "2026-12-04",
-      "abstract": "We introduce a family of $N$ explicitly time-dependent integrable multistate Landau--Zener (MLZ) Hamiltonians, $H_1,\\ldots,H_N$. Physically, they describe a Majorana fermion interacting with $N$ charged fermions, with linearly time-dependent energy levels and additional Coulomb-like interactions. The model is a many-body system that has only linear time-dependent or constant parameters in all $N$ commuting Hamiltonians.",
+      "publishDate": "2026-12-07",
+      "abstract": "Bayesian networks are probabilistic graphical models built from conditional probability distributions (CPDs) and are widely used in science. We present a formalism that combines operator theory and graph theory by representing each CPD of a Bayesian network as the transition kernel of a bounded Markov operator. This formalism is motivated by gravitational-wave astronomy, where growing catalogs of binary black hole (BBH) mergers are analyzed with hierarchical Bayesian inference whose structure an",
       "keywords": [],
-      "arxivId": "2612.07973v1",
+      "arxivId": "2612.11708v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+      "title": "de Sitter Quantum Gravity from Observer Bootstrap",
       "authors": [
-        "Jaden Park",
-        "Yiqun Mei",
-        "Yong Jae Lee",
-        "Shraman Pramanick"
+        "Chethan Krishnan"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-04",
-      "abstract": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from action-exposure bias: during closed-loop execution, deviations of predicted actions from expert actions shift the visited state distribution away from the training data, degrading subsequent predictions and compounding into task failure. To expose the policy to frequent state shifts and diverse fai",
+      "publishDate": "2026-12-07",
+      "abstract": "We propose a nonperturbative approach to $2+1$-dimensional de Sitter quantum gravity that takes the (analytically continued) Virasoro gluing skeleton as the fundamental object, rather than individual CFTs. This provides a framework for holographic theories naturally formulated in terms of closed Wilson networks representing observers and their interactions, rather than boundary duals. The observer spectrum, couplings and a microscopic torus vacuum closing are to be bootstrapped by imposing gluin",
       "keywords": [],
-      "arxivId": "2612.07980v1",
+      "arxivId": "2612.11700v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Rapid solidification of the mushy magma ocean traps water in the mantle and suppresses chemical fractionation",
+      "title": "Conformal soliton resolution for the 3D energy-critical wave equation: elliptic and geometric equivalences",
       "authors": [
-        "Yoshinori Miyazaki"
+        "Xuwen Chen",
+        "Justin Holmer",
+        "Shunlin Shen"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-04",
-      "abstract": "The solidification of a magma ocean often marks the final stage of planetary accretion, during which volatiles may outgas and the mantle chemically fractionate. In this study, a 1-D thermochemical model of a coupled atmosphere-magma ocean system is presented, with Gibbs energy minimization self-consistently providing the melt fraction, superadiabaticity, and melt-solid density contrast at every time step. The results highlight gravitational instability within the growing mushy layer as the leadi",
+      "publishDate": "2026-12-07",
+      "abstract": "Soliton resolution predicts that a nonlinear wave eventually separates into free radiation and finitely many traveling waves whose shapes are fixed up to translation and rescaling. We study this problem for forward-global solutions of the three-dimensional focusing energy-critical wave equation that remain bounded in the energy space. Our earlier counterexamples exhibit a localized core whose shape continues to change through conformal transformations. We establish that allowing each core to var",
       "keywords": [],
-      "arxivId": "2612.07971v1",
+      "arxivId": "2612.11685v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "The 1:2:3 scaling relation for SOS level lines",
+      "title": "Online Neural Postselection of Fault-Tolerant Quantum Resources",
       "authors": [
-        "Joseph Chen",
-        "Milind Hegde",
-        "Yujin H. Kim",
-        "Christian Serio"
+        "Hongkun Chen",
+        "Grace M. Sommers",
+        "J. Wilson Staples",
+        "Yifan F. Zhang"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-04",
-      "abstract": "We study the $(2+1)$D Solid-on-Solid (SOS) model above a hard wall in a box of side length $L$ and zero boundary conditions. This is a classical integer-valued random surface model for the formation of crystals. The macroscopic geometry of the surface is described by $\\asymp \\log L$-many nested level lines, whose joint scaling limit features four flat facets and non-Gaussian fluctuations from these flat facets. We prove that the fluctuations of the level lines of the SOS model from their flat fa",
-      "keywords": [
-        "interface"
+      "publishDate": "2026-12-07",
+      "abstract": "Postselection can suppress logical errors in quantum error-correcting codes. Applying it to resource states before use allows rejected resources to be prepared again without restarting the entire computation. However, selection must then rely on incomplete detector records, making it challenging to assess the quality of resource states. We develop a general framework for scalable online postselection in fault-tolerant quantum computation, in which a neural network is trained to assess resource-s",
+      "keywords": [],
+      "arxivId": "2612.11713v1",
+      "doi": "",
+      "relevance": "medium"
+    },
+    {
+      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "authors": [
+        "Zehan Zheng",
+        "Wei Cao",
+        "Chenlong Wang",
+        "Xingrui Wang",
+        "Esther Xu Fei",
+        "Jianwen Xie",
+        "Yaoyao Liu",
+        "Jieneng Chen"
       ],
-      "arxivId": "2612.07964v1",
+      "journal": "arXiv",
+      "publishDate": "2026-12-07",
+      "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bri",
+      "keywords": [],
+      "arxivId": "2612.11712v1",
+      "doi": "",
+      "relevance": "medium"
+    },
+    {
+      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "authors": [
+        "Shihao Wang",
+        "Zhiyuan Qi",
+        "Xinyu Wei",
+        "Yanjun Guo",
+        "Pengfei Wang",
+        "Xuyang Liu",
+        "Zhiding Yu",
+        "Lei Zhang"
+      ],
+      "journal": "arXiv",
+      "publishDate": "2026-12-07",
+      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present W",
+      "keywords": [],
+      "arxivId": "2612.11709v1",
       "doi": "",
       "relevance": "medium"
     }
