@@ -1,104 +1,110 @@
 {
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "papers": [
     {
-      "title": "Operator-Graph Theory of Bayesian Networks: Applications to Binary Black Hole Population Inference and Model Classification",
+      "title": "Linear Perturbation Theory for Cosmological First-Order Phase Transitions",
       "authors": [
-        "Nathan Steinle",
-        "Aaron Rossi",
-        "Pablo Misael Contreras Barron",
-        "Margherita Maria Ferrari",
-        "Samar Safi-Harb"
+        "Yann Gouttenoire",
+        "Marek Lewicki",
+        "Piotr Toczek",
+        "Ville Vaskonen"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-07",
-      "abstract": "Bayesian networks are probabilistic graphical models built from conditional probability distributions (CPDs) and are widely used in science. We present a formalism that combines operator theory and graph theory by representing each CPD of a Bayesian network as the transition kernel of a bounded Markov operator. This formalism is motivated by gravitational-wave astronomy, where growing catalogs of binary black hole (BBH) mergers are analyzed with hierarchical Bayesian inference whose structure an",
+      "publishDate": "2026-12-08",
+      "abstract": "We develop linear cosmological perturbation theory for slow first-order phase transitions, in which the randomness of bubble nucleation sources the density and metric perturbations. We average the linearised Einstein and energy-momentum conservation equations over comoving spherical volumes and solve them for each nucleation history. The walls carry energy across the boundary of these volumes, a contribution that earlier semi-analytical calculations left out. After the walls collide, we bracket ",
       "keywords": [],
-      "arxivId": "2612.11708v1",
+      "arxivId": "2612.13696v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "de Sitter Quantum Gravity from Observer Bootstrap",
+      "title": "Bubble Walls Revive Primordial Black Holes from Supercooled Phase Transitions",
       "authors": [
-        "Chethan Krishnan"
+        "Yann Gouttenoire",
+        "Marek Lewicki",
+        "Piotr Toczek",
+        "Ville Vaskonen"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-07",
-      "abstract": "We propose a nonperturbative approach to $2+1$-dimensional de Sitter quantum gravity that takes the (analytically continued) Virasoro gluing skeleton as the fundamental object, rather than individual CFTs. This provides a framework for holographic theories naturally formulated in terms of closed Wilson networks representing observers and their interactions, rather than boundary duals. The observer spectrum, couplings and a microscopic torus vacuum closing are to be bootstrapped by imposing gluin",
+      "publishDate": "2026-12-08",
+      "abstract": "We show that strongly supercooled first-order phase transitions efficiently form primordial black holes (PBHs), contrary to recent results. The difference comes from the bubble walls, which carry the released vacuum energy into the regions that are still in the false vacuum and source the metric perturbations. Bracketing the fate of the walls after they collide between free streaming and instant thermalisation, we find that PBHs exceed the dark matter abundance for $β/H_\\star\\lesssim5$--$8$ arou",
       "keywords": [],
-      "arxivId": "2612.11700v1",
+      "arxivId": "2612.13695v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Conformal soliton resolution for the 3D energy-critical wave equation: elliptic and geometric equivalences",
+      "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
       "authors": [
-        "Xuwen Chen",
-        "Justin Holmer",
-        "Shunlin Shen"
+        "Joseph Tindall",
+        "Johnnie Gray",
+        "Siddhant Midha",
+        "Matthew T. Fishman",
+        "Michael P. Zaletel",
+        "Dmitry A. Abanin",
+        "Garnet Kin-Lic Chan",
+        "E. Miles Stoudenmire"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-07",
-      "abstract": "Soliton resolution predicts that a nonlinear wave eventually separates into free radiation and finitely many traveling waves whose shapes are fixed up to translation and rescaling. We study this problem for forward-global solutions of the three-dimensional focusing energy-critical wave equation that remain bounded in the energy space. Our earlier counterexamples exhibit a localized core whose shape continues to change through conformal transformations. We establish that allowing each core to var",
+      "publishDate": "2026-12-08",
+      "abstract": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\\log Z$ associated with a tensor network. BP makes the simplest such approximation, the Bethe free energy, stationary. Its stationary point then provides the environments, gauges and ",
       "keywords": [],
-      "arxivId": "2612.11685v1",
+      "arxivId": "2612.13693v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Online Neural Postselection of Fault-Tolerant Quantum Resources",
+      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
       "authors": [
-        "Hongkun Chen",
-        "Grace M. Sommers",
-        "J. Wilson Staples",
-        "Yifan F. Zhang"
+        "Byungjun Kim",
+        "Hyunsoo Cha",
+        "Shengze Wang",
+        "Alex Trevithick",
+        "Shalini De Mello",
+        "Hanbyul Joo"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-07",
-      "abstract": "Postselection can suppress logical errors in quantum error-correcting codes. Applying it to resource states before use allows rejected resources to be prepared again without restarting the entire computation. However, selection must then rely on incomplete detector records, making it challenging to assess the quality of resource states. We develop a general framework for scalable online postselection in fault-tolerant quantum computation, in which a neural network is trained to assess resource-s",
+      "publishDate": "2026-12-08",
+      "abstract": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and th",
       "keywords": [],
-      "arxivId": "2612.11713v1",
+      "arxivId": "2612.13701v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
+      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
       "authors": [
-        "Zehan Zheng",
-        "Wei Cao",
-        "Chenlong Wang",
-        "Xingrui Wang",
-        "Esther Xu Fei",
-        "Jianwen Xie",
-        "Yaoyao Liu",
-        "Jieneng Chen"
+        "Mengting Chen",
+        "Zuan Gao",
+        "Taihang Hu",
+        "Yefeng Shen",
+        "Xingjian Wang",
+        "Zhao Wang",
+        "Zhengtao Wu",
+        "Hao Yan"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-07",
-      "abstract": "Most 3D shapes are represented as meshes or other dense formats, which are unstructured and difficult to edit. Code offers a compelling alternative: programs express shapes as structured, editable compositions of parametric operations and can be generated autoregressively by leveraging the priors of large language models. However, existing image-to-program methods are either restricted to mechanical CAD models or rely on iterative render-and-compare agents that incur high inference costs. To bri",
+      "publishDate": "2026-12-08",
+      "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content.",
       "keywords": [],
-      "arxivId": "2612.11712v1",
+      "arxivId": "2612.13700v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
+      "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
       "authors": [
-        "Shihao Wang",
-        "Zhiyuan Qi",
-        "Xinyu Wei",
-        "Yanjun Guo",
-        "Pengfei Wang",
-        "Xuyang Liu",
-        "Zhiding Yu",
-        "Lei Zhang"
+        "Tanuj Khattar",
+        "Adam Zalcman",
+        "Martin Ekerå",
+        "Ryan Babbush",
+        "Craig Gidney"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-07",
-      "abstract": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present W",
+      "publishDate": "2026-12-08",
+      "abstract": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from ${\\sim}\\,m/w$ windowed group operations on a single primed machine down to just one such o",
       "keywords": [],
-      "arxivId": "2612.11709v1",
+      "arxivId": "2612.13694v1",
       "doi": "",
       "relevance": "medium"
     }
