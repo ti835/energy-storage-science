@@ -1,113 +1,69 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-11",
   "papers": [
     {
-      "title": "Linear Perturbation Theory for Cosmological First-Order Phase Transitions",
+      "title": "How squeezing shapes the relations between heat, spin, and photocurrents in open quantum systems",
       "authors": [
-        "Yann Gouttenoire",
-        "Marek Lewicki",
-        "Piotr Toczek",
-        "Ville Vaskonen"
+        "Debopriyo Ghosh",
+        "Devvrat Tiwari",
+        "Subhashish Banerjee"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-08",
-      "abstract": "We develop linear cosmological perturbation theory for slow first-order phase transitions, in which the randomness of bubble nucleation sources the density and metric perturbations. We average the linearised Einstein and energy-momentum conservation equations over comoving spherical volumes and solve them for each nucleation history. The walls carry energy across the boundary of these volumes, a contribution that earlier semi-analytical calculations left out. After the walls collide, we bracket ",
+      "publishDate": "2026-12-09",
+      "abstract": "Heat and spin currents are central to quantum thermodynamics and transport, but they are expectation values of the system state, not what an experiment records. A detector monitoring the environment instead records quanta, whose statistics are given by full counting statistics (FCS). We compare heat and spin currents with the currents measured by photodetection of the bath, and derive exact relations between them. We study a driven qubit and two coupled qubits in local squeezed thermal baths, an",
       "keywords": [],
-      "arxivId": "2612.13696v1",
+      "arxivId": "2612.15480v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Bubble Walls Revive Primordial Black Holes from Supercooled Phase Transitions",
+      "title": "Dark Matter Direct-Detection Experiments as Gravitational-Wave Telescopes at X-Ray Frequencies",
       "authors": [
-        "Yann Gouttenoire",
-        "Marek Lewicki",
-        "Piotr Toczek",
-        "Ville Vaskonen"
+        "Pablo Figueroa",
+        "Camilo García-Cely",
+        "Giacomo Landini"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-08",
-      "abstract": "We show that strongly supercooled first-order phase transitions efficiently form primordial black holes (PBHs), contrary to recent results. The difference comes from the bubble walls, which carry the released vacuum energy into the regions that are still in the false vacuum and source the metric perturbations. Bracketing the fate of the walls after they collide between free streaming and instant thermalisation, we find that PBHs exceed the dark matter abundance for $β/H_\\star\\lesssim5$--$8$ arou",
+      "publishDate": "2026-12-09",
+      "abstract": "We propose a new strategy for probing high-frequency gravitational waves (GWs) through their conversion into electromagnetic radiation in the microscopic electric fields of atoms, opening the possibility of using dark matter direct-detection experiments as GW telescopes. We derive the conversion cross section in atomic targets and show that the conversion in crystals is coherent when the Bragg condition is satisfied. Using data from liquid-xenon experiments, we obtain world-leading laboratory co",
       "keywords": [],
-      "arxivId": "2612.13695v1",
+      "arxivId": "2612.15478v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Belief Propagation for Tensor Networks: A Free Energy Perspective",
+      "title": "An Intrinsically Active Ordered Phase on a Tree",
       "authors": [
-        "Joseph Tindall",
-        "Johnnie Gray",
-        "Siddhant Midha",
-        "Matthew T. Fishman",
-        "Michael P. Zaletel",
-        "Dmitry A. Abanin",
-        "Garnet Kin-Lic Chan",
-        "E. Miles Stoudenmire"
+        "Zac Tobias",
+        "Charles Stahl",
+        "Vedika Khemani"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-08",
-      "abstract": "Belief propagation (BP), long a workhorse of statistical inference and error correction, has emerged as a powerful tool for contracting and optimizing tensor networks. In this Perspective we present tensor network BP and its extensions from a single viewpoint: the region-based approximation of the free energy $F = -\\log Z$ associated with a tensor network. BP makes the simplest such approximation, the Bethe free energy, stationary. Its stationary point then provides the environments, gauges and ",
+      "publishDate": "2026-12-09",
+      "abstract": "We introduce a simple, spatially uniform nonreciprocal majority-vote rule on the Cayley tree that stabilizes long-range order (LRO) that cannot exist in equilibrium. The Ising model on a tree with free boundary conditions, like its one-dimensional counterpart, cannot host LRO in thermal equilibrium because it has no loops, so arbitrarily large domains can be flipped at a finite energy cost. This also limits memory times in both the chain and the tree to at most polynomial in the number of spins ",
       "keywords": [],
-      "arxivId": "2612.13693v1",
+      "arxivId": "2612.15477v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+      "title": "RobotArena$\\infty$ 360: Open-World Robot Evaluation with Simulation-Native Agentic Scoring",
       "authors": [
-        "Byungjun Kim",
-        "Hyunsoo Cha",
-        "Shengze Wang",
-        "Alex Trevithick",
-        "Shalini De Mello",
-        "Hanbyul Joo"
+        "Pang-Chi Lo",
+        "Kashu Yamazaki",
+        "Yash Jangir",
+        "Brian Yang",
+        "Yidi Zhang",
+        "Katerina Fragkiadaki"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-08",
-      "abstract": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time remains difficult. We introduce Twin-in-the-Loop, which couples a video generator with a shared digital twin: the generator produces interactions, and the twin stores the resulting object poses. Given renders of the twin and th",
+      "publishDate": "2026-12-09",
+      "abstract": "Evaluating robot policies at scale remains a fundamental bottleneck: real-world testing is costly and difficult to reproduce, while simulation benchmarks require substantial environment engineering and manually designed task evaluators. We introduce RobotArena$\\infty$ 360, a framework for scalable, simulation-native evaluation of robot policies. Given a single image of a real manipulation environment, RobotArena$\\infty$ 360 constructs a fully 3D interactive digital twin by combining generative G",
       "keywords": [],
-      "arxivId": "2612.13701v1",
-      "doi": "",
-      "relevance": "medium"
-    },
-    {
-      "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
-      "authors": [
-        "Mengting Chen",
-        "Zuan Gao",
-        "Taihang Hu",
-        "Yefeng Shen",
-        "Xingjian Wang",
-        "Zhao Wang",
-        "Zhengtao Wu",
-        "Hao Yan"
-      ],
-      "journal": "arXiv",
-      "publishDate": "2026-12-08",
-      "abstract": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a streaming, high-quality, and interactive try-on framework. First, we develop an efficient pipeline that constructs training triplets consisting of a source video, a garment image, and a target video with interaction-rich content.",
-      "keywords": [],
-      "arxivId": "2612.13700v1",
-      "doi": "",
-      "relevance": "medium"
-    },
-    {
-      "title": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies",
-      "authors": [
-        "Tanuj Khattar",
-        "Adam Zalcman",
-        "Martin Ekerå",
-        "Ryan Babbush",
-        "Craig Gidney"
-      ],
-      "journal": "arXiv",
-      "publishDate": "2026-12-08",
-      "abstract": "Shor's algorithm for the discrete logarithm problem splits into a pre-key phase, in which the quantum computer is primed given a description and a generator of the group, and a post-key phase that depends on the target public key. In this work, we show how to distribute the recovery of an $m$-bit private key across a sufficiently large network of primed quantum computers to reduce the post-key latency from ${\\sim}\\,m/w$ windowed group operations on a single primed machine down to just one such o",
-      "keywords": [],
-      "arxivId": "2612.13694v1",
+      "arxivId": "2612.15479v1",
       "doi": "",
       "relevance": "medium"
     }
   ],
-  "totalCount": 6
+  "totalCount": 4
 }
