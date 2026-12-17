@@ -1,97 +1,105 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "papers": [
     {
-      "title": "Soft cavity modes and the scalar response of a Schwarzschild star near the Buchdahl limit",
+      "title": "Pairing in models of high-$T_c$ superconductivity governed by an emergent resonance",
       "authors": [
-        "Madhur Mehta"
+        "Tizian Blatz",
+        "Pit Bermes",
+        "Hannah Lange",
+        "Ulrich Schollwöck",
+        "Fabian Grusdt",
+        "Annabelle Bohrdt"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-15",
-      "abstract": "When is a low-frequency expansion enough to describe how a compact object responds to a wave? We study a massless scalar monopole in a constant-density Schwarzschild star approaching the Buchdahl limit, $2M/R=8/9-ε$. As the central redshift diverges, a tower of interior modes moves down to $ωR\\sim\\sqrtε$. These modes set the radius of convergence of the local derivative expansion of the finite-radius response, which therefore shrinks as $\\sqrtε$. In the double-scaling limit $ε\\to0$ at fixed $λ=ω",
+      "publishDate": "2026-12-16",
+      "abstract": "Despite decades of numerical and experimental progress, the microscopic organizing principle underlying the rich pairing physics in Hubbard and $t$-$J$ models of high-$T_c$ superconductivity has remained elusive. Combining large-scale numerical simulations with analytical theory, we discover a crossover between extended and tightly bound pairs, common to both models. This crossover is governed by an emergent resonance between two qualitatively distinct microscopic pairing channels: magnetic-pola",
       "keywords": [],
-      "arxivId": "2612.25150v1",
+      "arxivId": "2612.27230v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Shockwaves in type IIB warped compactifications and graviton mediated amplitudes",
+      "title": "Per-event quantum state tomography at particle colliders",
       "authors": [
-        "Naman Agarwal",
-        "Ratul Mahanta"
+        "Radoslaw Piotr Grabarczyk",
+        "Christopher Gorham Lester"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-15",
-      "abstract": "We construct exact gravitational shockwave solutions in warped type IIB flux compactifications on Calabi-Yau orientifolds. We identify shockwave sources arising from within type IIB string theory itself, namely, null gauge field configurations on spacefilling D3-branes, apart from the conventional massless point particle source. The former construction is achieved by arranging these gauge field configurations in pairs of opposite signs. Using the time delay experienced by a massless probe crossi",
+      "publishDate": "2026-12-16",
+      "abstract": "We introduce a new method for inferring the spin-density matrix of a set of decaying particles produced at particle colliders without binning production kinematics. The method allows for a per-event spin-density matrix extraction from data with fiducial cuts and detection inefficiencies. Using a neural-network-based approach, we introduce a loss function capable of fitting the spin-density matrix directly from the sample at hand without the need for calibration curves or extrapolation to full ph",
       "keywords": [],
-      "arxivId": "2612.25146v1",
+      "arxivId": "2612.27204v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Training for Track &amp; Field: A Benchmark of Machine-Learning-Based Track Finders in High-Luminosity LHC Conditions",
+      "title": "The QCD Phase Diagram: chiral crossover and deconfinement",
       "authors": [
-        "Benjamin Huth",
-        "Daniel Murnane"
+        "Frithjof Karsch",
+        "Michał Marczenko",
+        "Krzysztof Redlich",
+        "Christian Schmidt"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-15",
-      "abstract": "Machine learning (ML) track-finders present a promising direction for reconstructing multiple exotic and unconventional track signatures, with one approach. This first requires knowing how well they perform the simpler task of reconstructing conventional tracks, but published results use different datasets, particle selections and definitions of a matched track. We compare graph neural network (GNN) and transformer track-finders with the combinatorial Kalman filter (CKF) tracks of the open Colli",
-      "keywords": [
-        "machine learning"
-      ],
-      "arxivId": "2612.25133v1",
-      "doi": "",
-      "relevance": "medium"
-    },
-    {
-      "title": "Tour the World Using Internet Photos",
-      "authors": [
-        "Laith Tahboub",
-        "Vinayak Gupta",
-        "Hadi Alzayer",
-        "Jia-Bin Huang"
-      ],
-      "journal": "arXiv",
-      "publishDate": "2026-12-15",
-      "abstract": "Rendering smooth flythroughs from a few Internet photos is hard: the photos cover the scene sparsely and vary in lighting, weather, and transient content. Reconstruction methods are faithful to the observed views but require dense view coverage, while generative models produce sharp frames but can hallucinate. We present WorldTour, a method that generates long, camera-controlled videos in the appearance of a chosen reference photo, without per-scene optimization. We fine-tune a pretrained video ",
+      "publishDate": "2026-12-16",
+      "abstract": "The phase diagram of quantum chromodynamics (QCD) encodes how strong-interaction matter behaves across extremes of temperature and baryon chemical potential. Properties of this matter, consisting of hadrons at low temperature/density and quarks and gluons at high temperature/densities, are deduced from lattice QCD calculations, functional renormalization group, and various phenomenological approaches, and they are studied experimentally in heavy-ion collisions. This ongoing vivid research progra",
       "keywords": [],
-      "arxivId": "2612.25140v1",
+      "arxivId": "2612.27188v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Classical Verification of Quantum Computation without Structure",
+      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
       "authors": [
-        "Atul Mantri"
+        "Xiuyu Yang",
+        "Haoyu Zhen",
+        "Yuncong Yang",
+        "Junyi Cao",
+        "Xueyang Yu",
+        "Chuang Gan"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-15",
-      "abstract": "We show that a public random oracle alone suffices for classical verification of quantum computation. An untrusted quantum prover sends a single classical string that anyone can check. To our knowledge, prior single-prover protocols with a classical verifier and no quantum setup rely on structured assumptions such as learning with errors, or primitives such as homomorphic encryption and obfuscation.\n  In the quantum random oracle model, we give publicly verifiable one-message classical protocols",
+      "publishDate": "2026-12-16",
+      "abstract": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fi",
       "keywords": [],
-      "arxivId": "2612.25138v1",
+      "arxivId": "2612.27229v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "The Case for Machine Cognition",
+      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
       "authors": [
-        "Adrian de Wynter",
-        "Mervat Abassy",
-        "Dominika Agnieszka Długosz",
-        "Xiangjue Dong",
-        "Karolina Drożdż",
-        "Anubhav Jangra",
-        "Jiseon Kim",
-        "Wei Li"
+        "Zhongxiao Cong",
+        "Alan Z. Song",
+        "Andrew Owens",
+        "Shubham Tulsiani"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-15",
-      "abstract": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with its own methods, definitions, and standards of evidence. As a result, findings are difficult to compare and sometimes contradictory, and proposals to improve their rigour have themselves developed lar",
-      "keywords": [
-        "machine learning"
+      "publishDate": "2026-12-16",
+      "abstract": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted ",
+      "keywords": [],
+      "arxivId": "2612.27228v1",
+      "doi": "",
+      "relevance": "medium"
+    },
+    {
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "authors": [
+        "Tingyi Yang",
+        "Yinghua Zhou",
+        "Hao Gu",
+        "Hao Dong",
+        "Maulik Bhatt",
+        "Thang Vu",
+        "Charles Ochoa",
+        "Rowan McAllister"
       ],
-      "arxivId": "2612.25135v1",
+      "journal": "arXiv",
+      "publishDate": "2026-12-16",
+      "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU mem",
+      "keywords": [],
+      "arxivId": "2612.27226v1",
       "doi": "",
       "relevance": "medium"
     }
