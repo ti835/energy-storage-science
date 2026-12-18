@@ -1,108 +1,94 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "papers": [
     {
-      "title": "Pairing in models of high-$T_c$ superconductivity governed by an emergent resonance",
+      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
       "authors": [
-        "Tizian Blatz",
-        "Pit Bermes",
-        "Hannah Lange",
-        "Ulrich Schollwöck",
-        "Fabian Grusdt",
-        "Annabelle Bohrdt"
+        "Konstantinos Kalyfommatos",
+        "Andrianos Michail",
+        "Marius Huber",
+        "Bill Psomas",
+        "Simon Clematide",
+        "Juri Opitz"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-16",
-      "abstract": "Despite decades of numerical and experimental progress, the microscopic organizing principle underlying the rich pairing physics in Hubbard and $t$-$J$ models of high-$T_c$ superconductivity has remained elusive. Combining large-scale numerical simulations with analytical theory, we discover a crossover between extended and tightly bound pairs, common to both models. This crossover is governed by an emergent resonance between two qualitatively distinct microscopic pairing channels: magnetic-pola",
+      "publishDate": "2026-12-17",
+      "abstract": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPre",
       "keywords": [],
-      "arxivId": "2612.27230v1",
+      "arxivId": "2612.29450v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Per-event quantum state tomography at particle colliders",
+      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
       "authors": [
-        "Radoslaw Piotr Grabarczyk",
-        "Christopher Gorham Lester"
+        "Shravan Venkatraman",
+        "Abdelrahman Shaker",
+        "Rao Muhammad Anwer",
+        "Salman Khan",
+        "Fahad Khan"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-16",
-      "abstract": "We introduce a new method for inferring the spin-density matrix of a set of decaying particles produced at particle colliders without binning production kinematics. The method allows for a per-event spin-density matrix extraction from data with fiducial cuts and detection inefficiencies. Using a neural-network-based approach, we introduce a loss function capable of fitting the spin-density matrix directly from the sample at hand without the need for calibration curves or extrapolation to full ph",
+      "publishDate": "2026-12-17",
+      "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and ",
       "keywords": [],
-      "arxivId": "2612.27204v1",
+      "arxivId": "2612.29447v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "The QCD Phase Diagram: chiral crossover and deconfinement",
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
       "authors": [
-        "Frithjof Karsch",
-        "Michał Marczenko",
-        "Krzysztof Redlich",
-        "Christian Schmidt"
+        "Umair Nawaz",
+        "Ufaq Khan",
+        "Abdelrahman M. Shaker",
+        "Muhammad Haris Khan",
+        "Salman Khan",
+        "Fahad Shahbaz Khan"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-16",
-      "abstract": "The phase diagram of quantum chromodynamics (QCD) encodes how strong-interaction matter behaves across extremes of temperature and baryon chemical potential. Properties of this matter, consisting of hadrons at low temperature/density and quarks and gluons at high temperature/densities, are deduced from lattice QCD calculations, functional renormalization group, and various phenomenological approaches, and they are studied experimentally in heavy-ion collisions. This ongoing vivid research progra",
+      "publishDate": "2026-12-17",
+      "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outp",
       "keywords": [],
-      "arxivId": "2612.27188v1",
+      "arxivId": "2612.29444v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Cardea: Learning How Much Robot Policies Should Rely on Imagination",
+      "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
       "authors": [
-        "Xiuyu Yang",
-        "Haoyu Zhen",
-        "Yuncong Yang",
-        "Junyi Cao",
-        "Xueyang Yu",
-        "Chuang Gan"
+        "Da-Chuan Lu"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-16",
-      "abstract": "Joint video-action models, or world action models, generate an imagined future with each action chunk, which their actions attend to. The joint-modeling policy always fully relies on it and the video-free policy never does, yet neither is best on every task. We present Cardea, which learns how much to rely on the imagined future in each state. An imagination gate scales the attention from action tokens to the imagined future and leaves the future itself unchanged. Its two ends recover the two fi",
-      "keywords": [],
-      "arxivId": "2612.27229v1",
+      "publishDate": "2026-12-17",
+      "abstract": "Lattice surgery implements logical operations on encoded qubits by merging and splitting surface-code patches. For a fixed two-dimensional quantum-double model based on a finite-dimensional $C^*$-Hopf algebra $H$, we consider a rectangular patch with alternating rough and smooth boundaries. The merge and split maps realize the Hopf--Frobenius structure of $H$ on the encoded states. By varying one smooth boundary and its two corner defects, we obtain more general $H$-comodule Frobenius algebras. ",
+      "keywords": [
+        "interface"
+      ],
+      "arxivId": "2612.29440v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "OpenVGL: Multi-view Pre-training Enables Efficient Visual Geometry Learning",
+      "title": "Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597",
       "authors": [
-        "Zhongxiao Cong",
-        "Alan Z. Song",
-        "Andrew Owens",
-        "Shubham Tulsiani"
+        "Osase Omoruyi",
+        "Grant R. Tremblay",
+        "Michael Reefe",
+        "Francoise Combes",
+        "Megan Donahue",
+        "Jade A. Gray",
+        "Stefi A. Baum",
+        "Elizabeth L. Blanton"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-16",
-      "abstract": "Feed-forward visual geometry models have steadily improved by training on ever-larger 3D-labeled datasets, with recent systems using millions of annotated sequences. However, such data is costly to obtain, and often proprietary, making these systems difficult to reproduce and study. We hypothesize that generalizable visual geometry prediction need not rely on large-scale 3D supervision, i.e., multi-view representations can be learned from abundant videos without 3D annotations, and then adapted ",
+      "publishDate": "2026-12-17",
+      "abstract": "Mechanical feedback from supermassive black holes offsets much of the radiative cooling in cool-core galaxy clusters, but how this feedback couples to the gas that has already condensed remains poorly understood. We investigate this coupling using JWST MIRI/MRS and NIRSpec spectroscopy of warm molecular hydrogen (H$_2$) across the central $\\sim 10$ kpc of the Abell 2597 brightest cluster galaxy, reaching spatial resolutions of $\\sim 250$ pc. The warm molecular gas forms narrow filaments and knot",
       "keywords": [],
-      "arxivId": "2612.27228v1",
-      "doi": "",
-      "relevance": "medium"
-    },
-    {
-      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
-      "authors": [
-        "Tingyi Yang",
-        "Yinghua Zhou",
-        "Hao Gu",
-        "Hao Dong",
-        "Maulik Bhatt",
-        "Thang Vu",
-        "Charles Ochoa",
-        "Rowan McAllister"
-      ],
-      "journal": "arXiv",
-      "publishDate": "2026-12-16",
-      "abstract": "Humans often experience daily events without knowing which details a later request will need. Motivated by this, we formulate late-bound manipulation, where a robot collects experience before receiving its task instruction. In this setting, the current observation alone is insufficient, and only a task-dependent part of history is useful. Existing memory policies typically process the full history, yet more history is not better. Irrelevant past events distract execution while driving up GPU mem",
-      "keywords": [],
-      "arxivId": "2612.27226v1",
+      "arxivId": "2612.29438v1",
       "doi": "",
       "relevance": "medium"
     }
   ],
-  "totalCount": 6
+  "totalCount": 5
 }
