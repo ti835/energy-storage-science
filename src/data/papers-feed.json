@@ -1,94 +1,101 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "papers": [
     {
-      "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+      "title": "Effective Field Theory of Global Axion Strings I. Derivation of the Worldsheet Action",
       "authors": [
-        "Konstantinos Kalyfommatos",
-        "Andrianos Michail",
-        "Marius Huber",
-        "Bill Psomas",
-        "Simon Clematide",
-        "Juri Opitz"
+        "Heejoo Kim",
+        "Seung J. Lee"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-17",
-      "abstract": "Text embeddings are a core representation in modern NLP, supporting tasks such as retrieval, clustering, classification, and semantic search. However, embeddings often have hundreds or thousands of dimensions, creating substantial storage and efficiency challenges at scale. In this work, we present a systematic study of post-hoc dimensionality reduction methods across multiple modern embedding backbones, compression ratios, and downstream tasks. As an additional contribution, we introduce GeoPre",
+      "publishDate": "2026-12-18",
+      "abstract": "For a global axion string of unit winding, the classical action of a complex scalar field is written as the sum of a worldsheet action and a bulk action for the Kalb--Ramond field. The solutions inside and outside a tube surrounding the string are matched at its surface. The radius $r_\\star$ of the tube plays the role of a factorisation scale. We give a local prescription for subtracting the singular part of the string's own field, which defines the regular field acting on the string. Matching t",
       "keywords": [],
-      "arxivId": "2612.29450v1",
+      "arxivId": "2612.31357v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Self-Sparsifying Representations in Joint-Embedding Predictive Architectures",
+      "title": "Stasis in the string landscape",
       "authors": [
-        "Shravan Venkatraman",
-        "Abdelrahman Shaker",
-        "Rao Muhammad Anwer",
-        "Salman Khan",
-        "Fahad Khan"
+        "Muthusamy Rajaguru",
+        "Flavio Tonioni"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-17",
-      "abstract": "Rectified LpJEPA enables direct control over representation sparsity in joint-embedding predictive architectures (JEPA), yet its performance degrades as representations approach extreme sparsity. We show that much of this degradation is an optimization cost rather than a limit of the sparse code, as aggressive sparsity shrinks gradients and limits early formation of informative features. We therefore introduce S$^2$-JEPA, a self-sparsifying JEPA that paces sparsification from loss curvature and ",
+      "publishDate": "2026-12-18",
+      "abstract": "A population of non-relativistic particles in the early universe may be expected to either decay away or eventually dominate over radiation. Towers of states becoming light at large field distances in string compactifications admit a different possibility. A populated tower can drive the evolution of the modulus controlling its masses, which in turn decrease precisely as the inverse scale factor. The coherently-oscillating tower, the rolling modulus and radiation thus maintain constant energy fr",
       "keywords": [],
-      "arxivId": "2612.29447v1",
+      "arxivId": "2612.31355v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "title": "The generalized Landau paradigm for quasi-local algebras",
       "authors": [
-        "Umair Nawaz",
-        "Ufaq Khan",
-        "Abdelrahman M. Shaker",
-        "Muhammad Haris Khan",
-        "Salman Khan",
-        "Fahad Shahbaz Khan"
+        "Corey Jones"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-17",
-      "abstract": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchoring Controller (DARC), a training-free method that uses every fresh evaluation twice: as an anchor for predicting complete model outputs, and as feedback on the forecast it replaces. DARC predicts outp",
+      "publishDate": "2026-12-18",
+      "abstract": "We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables. We introduce condensation representations and say that two representations belong to the same universality class if they are unitarily equivalent up to a factorizable automorphism after stabilization. For a simple rational quasi-local algebra admitting at least one condensation representation, we prove that the condensa",
       "keywords": [],
-      "arxivId": "2612.29444v1",
+      "arxivId": "2612.31353v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Algebraic structures from lattice surgery on Hopf-algebra surface codes",
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
       "authors": [
-        "Da-Chuan Lu"
+        "Yang Liu",
+        "Zhenwei Wang",
+        "Yijia Guo",
+        "Pengfei Wang",
+        "Chenjie Cao",
+        "Junta Wu",
+        "Penghao Zhao",
+        "Jinhao Zhang"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-17",
-      "abstract": "Lattice surgery implements logical operations on encoded qubits by merging and splitting surface-code patches. For a fixed two-dimensional quantum-double model based on a finite-dimensional $C^*$-Hopf algebra $H$, we consider a rectangular patch with alternating rough and smooth boundaries. The merge and split maps realize the Hopf--Frobenius structure of $H$ on the encoded states. By varying one smooth boundary and its two corner defects, we obtain more general $H$-comodule Frobenius algebras. ",
-      "keywords": [
-        "interface"
-      ],
-      "arxivId": "2612.29440v1",
+      "publishDate": "2026-12-18",
+      "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with cont",
+      "keywords": [],
+      "arxivId": "2612.31363v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597",
+      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
       "authors": [
-        "Osase Omoruyi",
-        "Grant R. Tremblay",
-        "Michael Reefe",
-        "Francoise Combes",
-        "Megan Donahue",
-        "Jade A. Gray",
-        "Stefi A. Baum",
-        "Elizabeth L. Blanton"
+        "Kiet A. Nguyen",
+        "Aneesh Vartakavi",
+        "Serdar Cellat",
+        "Ismini Lourentzou"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-17",
-      "abstract": "Mechanical feedback from supermassive black holes offsets much of the radiative cooling in cool-core galaxy clusters, but how this feedback couples to the gas that has already condensed remains poorly understood. We investigate this coupling using JWST MIRI/MRS and NIRSpec spectroscopy of warm molecular hydrogen (H$_2$) across the central $\\sim 10$ kpc of the Abell 2597 brightest cluster galaxy, reaching spatial resolutions of $\\sim 250$ pc. The warm molecular gas forms narrow filaments and knot",
+      "publishDate": "2026-12-18",
+      "abstract": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. WEAVE uses camera poses and depths predicted by a strong frozen geometry model to reproject each refe",
       "keywords": [],
-      "arxivId": "2612.29438v1",
+      "arxivId": "2612.31360v1",
+      "doi": "",
+      "relevance": "medium"
+    },
+    {
+      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+      "authors": [
+        "Yifan Lin",
+        "Bowen Li",
+        "Ziyong Ma",
+        "Patrick Yin",
+        "Wenshan Wang",
+        "Sebastian Scherer"
+      ],
+      "journal": "arXiv",
+      "publishDate": "2026-12-18",
+      "abstract": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, t",
+      "keywords": [],
+      "arxivId": "2612.31359v1",
       "doi": "",
       "relevance": "medium"
     }
   ],
-  "totalCount": 5
+  "totalCount": 6
 }
