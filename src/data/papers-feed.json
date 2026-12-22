@@ -1,101 +1,83 @@
 {
-  "lastUpdated": "2026-12-21",
+  "lastUpdated": "2026-12-22",
   "papers": [
     {
-      "title": "Effective Field Theory of Global Axion Strings I. Derivation of the Worldsheet Action",
+      "title": "Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems",
       "authors": [
-        "Heejoo Kim",
-        "Seung J. Lee"
+        "Wen-jun Shi",
+        "Carlo Cafaro"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-18",
-      "abstract": "For a global axion string of unit winding, the classical action of a complex scalar field is written as the sum of a worldsheet action and a bulk action for the Kalb--Ramond field. The solutions inside and outside a tube surrounding the string are matched at its surface. The radius $r_\\star$ of the tube plays the role of a factorisation scale. We give a local prescription for subtracting the singular part of the string's own field, which defines the regular field acting on the string. Matching t",
+      "publishDate": "2026-12-21",
+      "abstract": "Quantum acceleration limits, which characterize how rapidly the speed of a quantum system can change in Hilbert space, have recently attracted considerable attention because of their potential applications in quantum thermodynamics, quantum control, and other areas of quantum science. Although inequalities governing quantum acceleration and the corresponding upper bounds have been primarily derived from time-energy uncertainty relations, their investigation has so far focused mainly on single-pa",
       "keywords": [],
-      "arxivId": "2612.31357v1",
+      "arxivId": "2612.35339v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Stasis in the string landscape",
+      "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
       "authors": [
-        "Muthusamy Rajaguru",
-        "Flavio Tonioni"
+        "Filipe Laitenberger",
+        "Patrick Haller",
+        "Alan Akbik"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-18",
-      "abstract": "A population of non-relativistic particles in the early universe may be expected to either decay away or eventually dominate over radiation. Towers of states becoming light at large field distances in string compactifications admit a different possibility. A populated tower can drive the evolution of the modulus controlling its masses, which in turn decrease precisely as the inverse scale factor. The coherently-oscillating tower, the rolling modulus and radiation thus maintain constant energy fr",
+      "publishDate": "2026-12-21",
+      "abstract": "Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit prediction of what a step would lead to before it is taken. In visual planning, such predictions are provided by action-conditioned joint-embedding predictive architectures (JEPAs), which predict the latent representation of the state that follows an action, so that a planner can search for actions with an outcome close to the goal. We transfer this approach to lan",
       "keywords": [],
-      "arxivId": "2612.31355v1",
+      "arxivId": "2612.35332v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "The generalized Landau paradigm for quasi-local algebras",
+      "title": "Constraints of Top Quark Flavour-Changing Neutral Currents from Scalar and Pseudoscalar Interactions",
       "authors": [
-        "Corey Jones"
+        "P. M. Ferreira",
+        "M. Mühlleitner",
+        "Maurice Schüßler"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-18",
-      "abstract": "We give a formulation of the generalized Landau paradigm for fusion category symmetries in $(1+1)$ dimensions in terms of representations of the algebra of symmetric observables. We introduce condensation representations and say that two representations belong to the same universality class if they are unitarily equivalent up to a factorizable automorphism after stabilization. For a simple rational quasi-local algebra admitting at least one condensation representation, we prove that the condensa",
+      "publishDate": "2026-12-21",
+      "abstract": "Flavor-changing neutral currents are highly suppressed in the Standard Model, but can be quite significant in more general models. While these processes for down-type quarks are strongly constrained experimentally, the same is not true for up-type quarks. In this sector, and in particular in top-quark interactions, experimental data is much less restrictive on the possibility of flavour-violating interactions. In this work, we extend the Standard Model by an additional Higgs doublet and study th",
       "keywords": [],
-      "arxivId": "2612.31353v1",
+      "arxivId": "2612.35330v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
       "authors": [
-        "Yang Liu",
-        "Zhenwei Wang",
-        "Yijia Guo",
-        "Pengfei Wang",
-        "Chenjie Cao",
-        "Junta Wu",
-        "Penghao Zhao",
-        "Jinhao Zhang"
+        "Nhan Pham",
+        "Harikrishna Sivvala",
+        "Manisha Verma",
+        "Biswa Sengupta"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-18",
-      "abstract": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with cont",
+      "publishDate": "2026-12-21",
+      "abstract": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstream steps are at least as accurate on correct inputs as on wrong ones. For general directed acyclic g",
       "keywords": [],
-      "arxivId": "2612.31363v1",
+      "arxivId": "2612.35337v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+      "title": "Pure discrete spectrum of one-dimensional $S$-adic tilings",
       "authors": [
-        "Kiet A. Nguyen",
-        "Aneesh Vartakavi",
-        "Serdar Cellat",
-        "Ismini Lourentzou"
+        "Valérie Berthé",
+        "Clemens Müllner",
+        "Yasushi Nagai",
+        "Wolfgang Steiner",
+        "Jörg Thuswaldner"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-18",
-      "abstract": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. WEAVE uses camera poses and depths predicted by a strong frozen geometry model to reproject each refe",
+      "publishDate": "2026-12-21",
+      "abstract": "Let $S$ be a set of substitutions over a finite alphabet. Sequences of substitutions from this set, i.e., elements of $S^\\mathbb{N}$, define $S$-adic sequences and tilings of the line by intervals, so-called $S$-adic tilings. We give a combinatorial criterion for an $S$-adic tiling flow to have pure discrete spectrum. This criterion extends known criteria in the sense that it also works for nonunimodular substitutions. Moreover, it is easier to state than the criteria that have been established ",
       "keywords": [],
-      "arxivId": "2612.31360v1",
-      "doi": "",
-      "relevance": "medium"
-    },
-    {
-      "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
-      "authors": [
-        "Yifan Lin",
-        "Bowen Li",
-        "Ziyong Ma",
-        "Patrick Yin",
-        "Wenshan Wang",
-        "Sebastian Scherer"
-      ],
-      "journal": "arXiv",
-      "publishDate": "2026-12-18",
-      "abstract": "Learning humanoid loco-manipulation often relies on task-specific motion references and imitation-based training. Collecting or generating these references is costly, and generalizing to diverse start and goal configurations may require strategies beyond those demonstrated. Initializing reinforcement learning from diverse intermediate task states offers a way to explore alternative strategies in simulation. We hypothesize that when learning contact-rich skills on high-degree-of-freedom robots, t",
-      "keywords": [],
-      "arxivId": "2612.31359v1",
+      "arxivId": "2612.35331v1",
       "doi": "",
       "relevance": "medium"
     }
   ],
-  "totalCount": 6
+  "totalCount": 5
 }
