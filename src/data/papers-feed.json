@@ -1,83 +1,103 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "papers": [
     {
-      "title": "Quantum Acceleration Limits and Entanglement in Interacting Two-Qubit Systems",
+      "title": "Testing the classicality of spin at particle colliders",
       "authors": [
-        "Wen-jun Shi",
-        "Carlo Cafaro"
+        "Ida Asljung",
+        "Radoslaw Grabarczyk"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-21",
-      "abstract": "Quantum acceleration limits, which characterize how rapidly the speed of a quantum system can change in Hilbert space, have recently attracted considerable attention because of their potential applications in quantum thermodynamics, quantum control, and other areas of quantum science. Although inequalities governing quantum acceleration and the corresponding upper bounds have been primarily derived from time-energy uncertainty relations, their investigation has so far focused mainly on single-pa",
+      "publishDate": "2026-12-22",
+      "abstract": "We identify a nontrivial superset of classical local hidden-variable theories (LHVTs) of spin correlations between decaying particles. Using Spekkens' notion of measurement noncontextuality, we argue that requiring an LHVT of well-studied spin-$J$ particles to be classical restricts every response function to be a combination of spherical harmonics of degree at most $2J$. We further show that using accessible momentum measurements without external settings, one can exclude all such classical LHV",
       "keywords": [],
-      "arxivId": "2612.35339v1",
+      "arxivId": "2612.37750v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
       "authors": [
-        "Filipe Laitenberger",
-        "Patrick Haller",
-        "Alan Akbik"
+        "Chongjun Tu",
+        "Wei Cheng",
+        "Peng Ye",
+        "Yicheng Rong",
+        "Gang Yu",
+        "Difan Zou",
+        "Tao Chen"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-21",
-      "abstract": "Language models solve reasoning problems by generating one step after another, each according to its likelihood, without an explicit prediction of what a step would lead to before it is taken. In visual planning, such predictions are provided by action-conditioned joint-embedding predictive architectures (JEPAs), which predict the latent representation of the state that follows an action, so that a planner can search for actions with an outcome close to the goal. We transfer this approach to lan",
+      "publishDate": "2026-12-22",
+      "abstract": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained M",
       "keywords": [],
-      "arxivId": "2612.35332v1",
+      "arxivId": "2612.37744v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Constraints of Top Quark Flavour-Changing Neutral Currents from Scalar and Pseudoscalar Interactions",
+      "title": "Tracking String Theory across Dimensions",
       "authors": [
-        "P. M. Ferreira",
-        "M. Mühlleitner",
-        "Maurice Schüßler"
+        "Elisabetta Armanini",
+        "Andrea Guerrieri",
+        "Kelian Häring"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-21",
-      "abstract": "Flavor-changing neutral currents are highly suppressed in the Standard Model, but can be quite significant in more general models. While these processes for down-type quarks are strongly constrained experimentally, the same is not true for up-type quarks. In this sector, and in particular in top-quark interactions, experimental data is much less restrictive on the possibility of flavour-violating interactions. In this work, we extend the Standard Model by an additional Higgs doublet and study th",
+      "publishDate": "2026-12-22",
+      "abstract": "In maximal supergravity the first correction to graviton scattering that depends on the UV completion is controlled by $α_d$, the coefficient of the $\\mathcal{R}^4$ term in the effective action. We use the S-matrix bootstrap to bound it from below in every dimension from eleven to five, and compare the bound with the minimum value predicted by String Theory. Below nine dimensions the graviton loops enter at the same order as $α_d$ or before it, and in six and five dimensions the total cross sect",
       "keywords": [],
-      "arxivId": "2612.35330v1",
+      "arxivId": "2612.37743v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+      "title": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
       "authors": [
-        "Nhan Pham",
-        "Harikrishna Sivvala",
-        "Manisha Verma",
-        "Biswa Sengupta"
+        "Zihang Lai",
+        "Tom Monnier",
+        "Andrea Vedaldi"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-21",
-      "abstract": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstream steps are at least as accurate on correct inputs as on wrong ones. For general directed acyclic g",
+      "publishDate": "2026-12-22",
+      "abstract": "Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely. We thus introduce CoWTracker2, which ports warping to sparse tracking. The key is to restore the local context that sparse tracking loses by co-tracking support points around the queries. We use the fact that warping preserves raw image features to predict whether e",
       "keywords": [],
-      "arxivId": "2612.35337v1",
+      "arxivId": "2612.37752v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Pure discrete spectrum of one-dimensional $S$-adic tilings",
+      "title": "Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems",
       "authors": [
-        "Valérie Berthé",
-        "Clemens Müllner",
-        "Yasushi Nagai",
-        "Wolfgang Steiner",
-        "Jörg Thuswaldner"
+        "Fei Yan",
+        "Andreas Weichselbaum",
+        "Lazar Kish",
+        "Igor Zaliznyak",
+        "Robert Konik"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-21",
-      "abstract": "Let $S$ be a set of substitutions over a finite alphabet. Sequences of substitutions from this set, i.e., elements of $S^\\mathbb{N}$, define $S$-adic sequences and tilings of the line by intervals, so-called $S$-adic tilings. We give a combinatorial criterion for an $S$-adic tiling flow to have pure discrete spectrum. This criterion extends known criteria in the sense that it also works for nonunimodular substitutions. Moreover, it is easier to state than the criteria that have been established ",
+      "publishDate": "2026-12-22",
+      "abstract": "Entanglement depth measures how many microscopic degrees of freedom must be entangled together to account for quantum correlations. The quantum Fisher information (QFI) provides one of the few experimentally available routes from a measured response to a witness of entanglement depth. In this letter, we focus on ways to improve the QFI bounds on entanglement depth by imposing the symmetries that are known to be already present in the system, such as the $SU(2)$ symmetry or $U(1)$ symmetry. To ce",
       "keywords": [],
-      "arxivId": "2612.35331v1",
+      "arxivId": "2612.37741v1",
+      "doi": "",
+      "relevance": "medium"
+    },
+    {
+      "title": "Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation",
+      "authors": [
+        "Chengkai Liu",
+        "Jianling Wang",
+        "Kai Yin",
+        "Lingfeng Shi",
+        "James Caverlee"
+      ],
+      "journal": "arXiv",
+      "publishDate": "2026-12-22",
+      "abstract": "Generative models have shown strong promise in sequential recommendation by casting next-item prediction as transporting a probability distribution toward the target item, offering richer expressiveness than discriminative recommenders. However, most existing generative recommenders share two limitations. First, they start generation from random noise, discarding the rich context in the user's history. Second, they model diverse user behaviors with a single generative flow, entangling two confli",
+      "keywords": [],
+      "arxivId": "2612.37739v1",
       "doi": "",
       "relevance": "medium"
     }
   ],
-  "totalCount": 5
+  "totalCount": 6
 }
