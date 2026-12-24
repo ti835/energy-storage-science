@@ -1,103 +1,86 @@
 {
-  "lastUpdated": "2026-12-23",
+  "lastUpdated": "2026-12-24",
   "papers": [
     {
-      "title": "Testing the classicality of spin at particle colliders",
+      "title": "The non-Abelian D-brane effective action from the Drinfeld associator",
       "authors": [
-        "Ida Asljung",
-        "Radoslaw Grabarczyk"
+        "Vishnu Jejjala"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-22",
-      "abstract": "We identify a nontrivial superset of classical local hidden-variable theories (LHVTs) of spin correlations between decaying particles. Using Spekkens' notion of measurement noncontextuality, we argue that requiring an LHVT of well-studied spin-$J$ particles to be classical restricts every response function to be a combination of spherical harmonics of degree at most $2J$. We further show that using accessible momentum measurements without external settings, one can exclude all such classical LHV",
+      "publishDate": "2026-12-23",
+      "abstract": "We construct a non-Abelian extension of the Dirac--Born--Infeld effective action for the massless bosonic fields on coincident D-branes in flat space. The commutator of two covariant derivatives relates the ordering of field strengths to derivative corrections. We determine both by matching spacetime tree amplitudes to the parity-even, single trace sector of the open superstring disk at arbitrary multiplicity and to all orders in $α'$. At each multiplicity, we subtract the complete tree amplitud",
       "keywords": [],
-      "arxivId": "2612.37750v1",
+      "arxivId": "2612.39767v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+      "title": "Morita Equivalence and Quantum Complementarity in M2-Branes",
       "authors": [
-        "Chongjun Tu",
-        "Wei Cheng",
-        "Peng Ye",
-        "Yicheng Rong",
-        "Gang Yu",
-        "Difan Zou",
-        "Tao Chen"
+        "Fabián Caro-Pérez",
+        "María Pilar García del Moral",
+        "Álvaro Restuccia"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-22",
-      "abstract": "Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one fixed checkpoint cannot serve diverse memory budgets. Training separate checkpoints per tier multiplies storage, whereas width-sliced supernets distort pretrained projections, one-shot pruners break reasoning closure, and conventional joint distillation can disrupt correct predictions at smaller budgets. We present Nested-MoE, a lightweight two-stage framework that adapts one pretrained M",
+      "publishDate": "2026-12-23",
+      "abstract": "A perfect finite pairing associated with a level-restricted torsion in compactified M2-branes determines a marked Weyl--Heisenberg $*$-algebra. We establish its isomorphism with the Weyl algebra of the MUF formalism and construct explicit invertible Morita bimodules. The correspondence preserves correlators and quantum complementarity, yielding arithmetic constraints on MUB and real SIC fiducials. Tannakian reconstruction recovers the finite central extension and its tensor structure. Subgroup p",
       "keywords": [],
-      "arxivId": "2612.37744v1",
+      "arxivId": "2612.39764v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Tracking String Theory across Dimensions",
+      "title": "Bond disorder and vacancies on hyperbolic lattices",
       "authors": [
-        "Elisabetta Armanini",
-        "Andrea Guerrieri",
-        "Kelian Häring"
+        "Christopher A. Leong",
+        "Bitan Roy"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-22",
-      "abstract": "In maximal supergravity the first correction to graviton scattering that depends on the UV completion is controlled by $α_d$, the coefficient of the $\\mathcal{R}^4$ term in the effective action. We use the S-matrix bootstrap to bound it from below in every dimension from eleven to five, and compare the bound with the minimum value predicted by String Theory. Below nine dimensions the graviton loops enter at the same order as $α_d$ or before it, and in six and five dimensions the total cross sect",
+      "publishDate": "2026-12-23",
+      "abstract": "The nearest-neighbor tight-binding model on a two-dimensional (2D) hyperbolic $\\{10, 3\\}$ (Schläfli symbol) lattice exhibits an emergent bipartite structure, belonging to the chiral orthogonal (BDI) symmetry class for spinless fermions. Under open boundary conditions, the plaquette-centered $\\{10, 3\\}$ lattice on a Poincaré disk also features a quadratically vanishing density of states (DOS) near zero energy, contrasting with the linear vanishing DOS in the Euclidean honeycomb $\\{6, 3\\}$ lattice",
       "keywords": [],
-      "arxivId": "2612.37743v1",
+      "arxivId": "2612.39763v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "CoWTracker2: Motion-Aware Sparse Point Tracking by Warping",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
       "authors": [
-        "Zihang Lai",
-        "Tom Monnier",
-        "Andrea Vedaldi"
+        "Yen-Jen Wang",
+        "Shuying Deng",
+        "Haozhe Jiang",
+        "S. Shankar Sastry",
+        "Haozhi Qi",
+        "Pieter Abbeel"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-22",
-      "abstract": "Feature warping has emerged as an excellent alternative to correlation volumes for dense point tracking. Yet many applications need tracks for only a few points, which sparse trackers provide more efficiently, flexibly and precisely. We thus introduce CoWTracker2, which ports warping to sparse tracking. The key is to restore the local context that sparse tracking loses by co-tracking support points around the queries. We use the fact that warping preserves raw image features to predict whether e",
+      "publishDate": "2026-12-23",
+      "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds",
       "keywords": [],
-      "arxivId": "2612.37752v1",
+      "arxivId": "2612.39768v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Symmetry-Enhanced Detection of Entanglement in Quantum Spin Systems",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
       "authors": [
-        "Fei Yan",
-        "Andreas Weichselbaum",
-        "Lazar Kish",
-        "Igor Zaliznyak",
-        "Robert Konik"
+        "Yuxuan Zhang",
+        "Yiwen Xie",
+        "Haoxiang Cao",
+        "Shaoyong Li",
+        "Hao Zhang",
+        "Dingjie Song",
+        "Junwen Miao",
+        "Tianlin Qu"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-22",
-      "abstract": "Entanglement depth measures how many microscopic degrees of freedom must be entangled together to account for quantum correlations. The quantum Fisher information (QFI) provides one of the few experimentally available routes from a measured response to a witness of entanglement depth. In this letter, we focus on ways to improve the QFI bounds on entanglement depth by imposing the symmetries that are known to be already present in the system, such as the $SU(2)$ symmetry or $U(1)$ symmetry. To ce",
+      "publishDate": "2026-12-23",
+      "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
       "keywords": [],
-      "arxivId": "2612.37741v1",
-      "doi": "",
-      "relevance": "medium"
-    },
-    {
-      "title": "Personalized Flow Matching with Dual Preference Dynamics for Sequential Recommendation",
-      "authors": [
-        "Chengkai Liu",
-        "Jianling Wang",
-        "Kai Yin",
-        "Lingfeng Shi",
-        "James Caverlee"
-      ],
-      "journal": "arXiv",
-      "publishDate": "2026-12-22",
-      "abstract": "Generative models have shown strong promise in sequential recommendation by casting next-item prediction as transporting a probability distribution toward the target item, offering richer expressiveness than discriminative recommenders. However, most existing generative recommenders share two limitations. First, they start generation from random noise, discarding the rich context in the user's history. Second, they model diverse user behaviors with a single generative flow, entangling two confli",
-      "keywords": [],
-      "arxivId": "2612.37739v1",
+      "arxivId": "2612.39766v1",
       "doi": "",
       "relevance": "medium"
     }
   ],
-  "totalCount": 6
+  "totalCount": 5
 }
