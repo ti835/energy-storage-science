@@ -1,83 +1,80 @@
 {
-  "lastUpdated": "2026-12-24",
+  "lastUpdated": "2026-12-25",
   "papers": [
     {
-      "title": "The non-Abelian D-brane effective action from the Drinfeld associator",
+      "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
       "authors": [
-        "Vishnu Jejjala"
+        "Stefan Đorđ ević"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-23",
-      "abstract": "We construct a non-Abelian extension of the Dirac--Born--Infeld effective action for the massless bosonic fields on coincident D-branes in flat space. The commutator of two covariant derivatives relates the ordering of field strengths to derivative corrections. We determine both by matching spacetime tree amplitudes to the parity-even, single trace sector of the open superstring disk at arbitrary multiplicity and to all orders in $α'$. At each multiplicity, we subtract the complete tree amplitud",
+      "publishDate": "2026-12-24",
+      "abstract": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches, one containing the static two-dimensional BTZ black hole family and the other admitting nonstatic solutions. We then couple conformal matter and include Polyakov-Liouville one-loop effects, which rend",
       "keywords": [],
-      "arxivId": "2612.39767v1",
+      "arxivId": "2612.41452v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Morita Equivalence and Quantum Complementarity in M2-Branes",
+      "title": "Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction",
       "authors": [
-        "Fabián Caro-Pérez",
-        "María Pilar García del Moral",
-        "Álvaro Restuccia"
+        "Zhi-Zhen Wang"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-23",
-      "abstract": "A perfect finite pairing associated with a level-restricted torsion in compactified M2-branes determines a marked Weyl--Heisenberg $*$-algebra. We establish its isomorphism with the Weyl algebra of the MUF formalism and construct explicit invertible Morita bimodules. The correspondence preserves correlators and quantum complementarity, yielding arithmetic constraints on MUB and real SIC fiducials. Tannakian reconstruction recovers the finite central extension and its tensor structure. Subgroup p",
+      "publishDate": "2026-12-24",
+      "abstract": "We compute protected D4--D2--D0 indices on compact Calabi--Yau hypersurfaces by following the flux and point excitations of a wrapped M5-brane to large volume. On the decantic threefold, a compact $(0,4)$ trace gives the primitive elliptic genus. For several branes the relative currents predict the energy at which a linear open-string matrix can contribute. At three branes a matrix that passes the gauge stability test leaves a bulk mode unpaired. Removing it changes the index by one and determin",
       "keywords": [],
-      "arxivId": "2612.39764v1",
+      "arxivId": "2612.41451v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Bond disorder and vacancies on hyperbolic lattices",
+      "title": "Discovery of Possibly Resonant Quasi Periodic Oscillations Using the XMM-Newton Observatory Data of Dwarf Nova Z Cha in Quiescence",
       "authors": [
-        "Christopher A. Leong",
-        "Bitan Roy"
+        "Şölen Balman"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-23",
-      "abstract": "The nearest-neighbor tight-binding model on a two-dimensional (2D) hyperbolic $\\{10, 3\\}$ (Schläfli symbol) lattice exhibits an emergent bipartite structure, belonging to the chiral orthogonal (BDI) symmetry class for spinless fermions. Under open boundary conditions, the plaquette-centered $\\{10, 3\\}$ lattice on a Poincaré disk also features a quadratically vanishing density of states (DOS) near zero energy, contrasting with the linear vanishing DOS in the Euclidean honeycomb $\\{6, 3\\}$ lattice",
+      "publishDate": "2026-12-24",
+      "abstract": "I present a study of broadband noise and quasi-periodic oscillations (QPOs) in the quiescent dwarf nova, Z Cha using the XMM-Newton Observatory in the 0.3-10.0 keV range. Such QPOs are important for the diagnosis of disk structure in Z Cha and other dwarf novae. I discover two QPOs using the archival XMM-Newton EPIC data at 4.55$\\pm$0.15 mHz (QPO1) and 7.8$\\pm$0.4 mHz (QPO2). I find a corresponding QPO in the simultaneous OM data (optical B-band) at 4.9$\\pm$0.4 mHz and its second harmonic at 10.",
       "keywords": [],
-      "arxivId": "2612.39763v1",
+      "arxivId": "2612.41431v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
       "authors": [
-        "Yen-Jen Wang",
-        "Shuying Deng",
-        "Haozhe Jiang",
-        "S. Shankar Sastry",
-        "Haozhi Qi",
-        "Pieter Abbeel"
+        "Shengqiong Wu",
+        "Michael Ying Yang",
+        "Long Chen",
+        "Angela Dai",
+        "Ranjay Krishna",
+        "Hao Fei"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-23",
-      "abstract": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failures, whereas existing methods trained for 15 minutes still fail on 18 to 496 clips on average. Closing these remaining failures within minutes is difficult because failed clips vary across random seeds",
+      "publishDate": "2026-12-24",
+      "abstract": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey exami",
       "keywords": [],
-      "arxivId": "2612.39768v1",
+      "arxivId": "2612.41457v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
       "authors": [
-        "Yuxuan Zhang",
-        "Yiwen Xie",
-        "Haoxiang Cao",
-        "Shaoyong Li",
-        "Hao Zhang",
-        "Dingjie Song",
-        "Junwen Miao",
-        "Tianlin Qu"
+        "Yiran Guan",
+        "Cheng Wang",
+        "Yuhan Liu",
+        "Pei Fu",
+        "Zhenbo Luo",
+        "Jian Luan",
+        "Dingkang Liang",
+        "Xiang Bai"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-23",
-      "abstract": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, v",
+      "publishDate": "2026-12-24",
+      "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, predicti",
       "keywords": [],
-      "arxivId": "2612.39766v1",
+      "arxivId": "2612.41456v1",
       "doi": "",
       "relevance": "medium"
     }
