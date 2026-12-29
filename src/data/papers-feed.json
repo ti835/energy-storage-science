@@ -1,83 +1,100 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "papers": [
     {
-      "title": "Spherical reduction of five-dimensional torsionless Chern-Simons gravity: eternal and evaporating BTZ black holes",
+      "title": "Resummed Power Corrections in Deeply Virtual Compton Scattering with Nuclei",
       "authors": [
-        "Stefan Đorđ ević"
+        "John Terry",
+        "Ivan Vitev",
+        "Weiyao Ke",
+        "Shohini Bhattacharya"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-24",
-      "abstract": "We perform a dimensional reduction of five-dimensional $SO(4,2)$ Chern-Simons theory of gravity in the torsionless (Riemannian) sector over the 3-sphere and obtain an effective two-dimensional dilaton gravity theory. We derive the reduced field equations and show that they have two vacuum branches, one containing the static two-dimensional BTZ black hole family and the other admitting nonstatic solutions. We then couple conformal matter and include Polyakov-Liouville one-loop effects, which rend",
+      "publishDate": "2026-12-28",
+      "abstract": "In this paper, we develop a theoretical framework for exploring the spatial partonic structure of nuclei in Deeply Virtual Compton Scattering (DVCS). We demonstrate that nuclear-enhanced power corrections enter through field-strength insertions and resum these insertions to all orders. We then demonstrate that the resummation of these corrections results in an effective shift in the longitudinal momentum fractions entering nuclear generalized parton distributions (GPDs). We find that the shift t",
       "keywords": [],
-      "arxivId": "2612.41452v1",
+      "arxivId": "2612.45394v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Higher rank polar MSW indices on compact Calabi--Yau threefolds through worldsheet construction",
+      "title": "Alert-Driven Triggering in Multiplexed Spectroscopic Surveys for Type Ia Supernova Cosmology",
       "authors": [
-        "Zhi-Zhen Wang"
+        "Jannik Truong",
+        "Greg Aldering",
+        "John Banovetz",
+        "Saul Perlmutter"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-24",
-      "abstract": "We compute protected D4--D2--D0 indices on compact Calabi--Yau hypersurfaces by following the flux and point excitations of a wrapped M5-brane to large volume. On the decantic threefold, a compact $(0,4)$ trace gives the primitive elliptic genus. For several branes the relative currents predict the energy at which a linear open-string matrix can contribute. At three branes a matrix that passes the gauge stability test leaves a bulk mode unpaired. Removing it changes the index by one and determin",
+      "publishDate": "2026-12-28",
+      "abstract": "Type Ia supernovae (SNe Ia) near the epoch of dark energy-matter equality are particularly sensitive probes of dynamical dark energy. Wide-field multi-object spectrographs such as DESI, 4MOST, and Subaru/PFS can obtain spectra of live supernovae at scale, thereby lowering the systematics floor of otherwise photometry-only campaigns. We develop strategies for transient programs that piggyback on such highly multiplexed parent spectroscopic surveys by re-prioritizing their observing queue based on",
       "keywords": [],
-      "arxivId": "2612.41451v1",
+      "arxivId": "2612.45389v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Discovery of Possibly Resonant Quasi Periodic Oscillations Using the XMM-Newton Observatory Data of Dwarf Nova Z Cha in Quiescence",
+      "title": "$α'$-Bootstrap II: The bosonic and heterotic string at eight derivatives",
       "authors": [
-        "Şölen Balman"
+        "Falk Hassler",
+        "Luca Scala"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-24",
-      "abstract": "I present a study of broadband noise and quasi-periodic oscillations (QPOs) in the quiescent dwarf nova, Z Cha using the XMM-Newton Observatory in the 0.3-10.0 keV range. Such QPOs are important for the diagnosis of disk structure in Z Cha and other dwarf novae. I discover two QPOs using the archival XMM-Newton EPIC data at 4.55$\\pm$0.15 mHz (QPO1) and 7.8$\\pm$0.4 mHz (QPO2). I find a corresponding QPO in the simultaneous OM data (optical B-band) at 4.9$\\pm$0.4 mHz and its second harmonic at 10.",
+      "publishDate": "2026-12-28",
+      "abstract": "In a recent work [arXiv:2607.05487], we proposed a new framework for the computation of $α'$ corrections in string theory. The method, called $α'$-bootstrap, relies on an extended version of double field theory. It is highly efficient from a computational point of view, due to its iterative nature that is easy to implement on a computer. Here we optimize the prescription and push the computations up to order $α'^3$. Leaving aside the $ζ(3)$-corrections, we find all corrections in the $a$ and $b$",
       "keywords": [],
-      "arxivId": "2612.41431v1",
+      "arxivId": "2612.45383v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+      "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
       "authors": [
-        "Shengqiong Wu",
-        "Michael Ying Yang",
-        "Long Chen",
-        "Angela Dai",
-        "Ranjay Krishna",
-        "Hao Fei"
+        "Arjun D. Shettigar",
+        "Sourin Das"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-24",
-      "abstract": "Scene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey exami",
+      "publishDate": "2026-12-28",
+      "abstract": "In the AdS/CFT correspondence, an operator at the centre of the bulk can be reconstructed from any connected region covering more than half of the boundary, wherever it lies. Perfect tensor-network models reproduce this only roughly. In the HaPPY code, the required fraction varies from $0.524$ to $0.724$ with the position of the region. Here we construct qudit holographic codes in which this fraction is less dependent on the position. The building blocks are absolutely maximally entangled (AME) ",
       "keywords": [],
-      "arxivId": "2612.41457v1",
+      "arxivId": "2612.45393v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "title": "Evo4D: Agentic Evolution of Seen &amp; Unseen 4D Worlds for Video Generation",
       "authors": [
-        "Yiran Guan",
-        "Cheng Wang",
-        "Yuhan Liu",
-        "Pei Fu",
-        "Zhenbo Luo",
-        "Jian Luan",
-        "Dingkang Liang",
-        "Xiang Bai"
+        "Shangzhe Di",
+        "Zeren Jiang",
+        "Junyu Xie",
+        "Dima Damen",
+        "Andrew Zisserman",
+        "Chuhan Zhang",
+        "Tengda Han"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-24",
-      "abstract": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, predicti",
+      "publishDate": "2026-12-28",
+      "abstract": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying world, so unseen dynamics cannot progress coherently. We present Evo4D, an agentic framework that represents the world explicitly as an executable 4D scene program in Blender. Given",
       "keywords": [],
-      "arxivId": "2612.41456v1",
+      "arxivId": "2612.45392v1",
+      "doi": "",
+      "relevance": "medium"
+    },
+    {
+      "title": "A Theory of Collective Communications",
+      "authors": [
+        "Ryan Yang"
+      ],
+      "journal": "arXiv",
+      "publishDate": "2026-12-28",
+      "abstract": "Collectives are core primitives for constructing distributed systems such as distributed machine learning systems. The importance of collectives has motivated a large number of studies, resulting in advances in both effective scheduling algorithms such as ring-based algorithms and high-performance implementation frameworks such as NCCL. In particular, the recent forests-based approaches apply graph-theory advances such as tree packing to establish optimal collective bandwidth for AllGather, maki",
+      "keywords": [
+        "machine learning"
+      ],
+      "arxivId": "2612.45381v1",
       "doi": "",
       "relevance": "medium"
     }
   ],
-  "totalCount": 5
+  "totalCount": 6
 }
