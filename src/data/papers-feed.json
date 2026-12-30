@@ -1,97 +1,94 @@
 {
-  "lastUpdated": "2026-12-29",
+  "lastUpdated": "2026-12-30",
   "papers": [
     {
-      "title": "Resummed Power Corrections in Deeply Virtual Compton Scattering with Nuclei",
+      "title": "Wall Crossing and Refined Kontsevich-Soibelman Operator",
       "authors": [
-        "John Terry",
-        "Ivan Vitev",
-        "Weiyao Ke",
-        "Shohini Bhattacharya"
+        "Anindya Banerjee",
+        "Ranveer Kumar Singh"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-28",
-      "abstract": "In this paper, we develop a theoretical framework for exploring the spatial partonic structure of nuclei in Deeply Virtual Compton Scattering (DVCS). We demonstrate that nuclear-enhanced power corrections enter through field-strength insertions and resum these insertions to all orders. We then demonstrate that the resummation of these corrections results in an effective shift in the longitudinal momentum fractions entering nuclear generalized parton distributions (GPDs). We find that the shift t",
+      "publishDate": "2026-12-29",
+      "abstract": "In arxiv:2511.07521, a refinement of the Kontsevich-Soibelman operator was introduced for 4d $\\CN=2$ superconformal field theories which admit a source/sink chamber. The trace of the refinement was shown to correctly reproduce the Macdonald index for a large class of theories. In this paper, we propose a refinement in any chamber of a theory which admits a source/sink chamber. We show that it is invariant under crossing walls of marginal stability given that no BPS rays cross the half-plane in c",
       "keywords": [],
-      "arxivId": "2612.45394v1",
+      "arxivId": "2612.47189v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Alert-Driven Triggering in Multiplexed Spectroscopic Surveys for Type Ia Supernova Cosmology",
+      "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
       "authors": [
-        "Jannik Truong",
-        "Greg Aldering",
-        "John Banovetz",
-        "Saul Perlmutter"
+        "Rishabh Bhardwaj",
+        "Cianan Conefrey-Shinozaki",
+        "Alexander Kunitsa",
+        "Diksha Dhawan",
+        "Torin F. Stetina",
+        "John Golden"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-28",
-      "abstract": "Type Ia supernovae (SNe Ia) near the epoch of dark energy-matter equality are particularly sensitive probes of dynamical dark energy. Wide-field multi-object spectrographs such as DESI, 4MOST, and Subaru/PFS can obtain spectra of live supernovae at scale, thereby lowering the systematics floor of otherwise photometry-only campaigns. We develop strategies for transient programs that piggyback on such highly multiplexed parent spectroscopic surveys by re-prioritizing their observing queue based on",
+      "publishDate": "2026-12-29",
+      "abstract": "Quantum algorithms for chemistry have mostly targeted the nonrelativistic Coulomb Hamiltonian, which fails for heavy elements, where strong correlation and spin-orbit coupling require a nonperturbative treatment. The exact two-component (X2C) Hamiltonian captures relativistic effects but breaks $S^2$ and $S_z$ symmetry, requires complex-valued algebra, and reduces two-electron integral symmetry from eightfold to fourfold. These changes heavily penalize classical multireference solvers but add no",
       "keywords": [],
-      "arxivId": "2612.45389v1",
+      "arxivId": "2612.47183v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "$α'$-Bootstrap II: The bosonic and heterotic string at eight derivatives",
+      "title": "Higher-Spin Holography from $n$-gon Triangulation",
       "authors": [
-        "Falk Hassler",
-        "Luca Scala"
+        "Yu-tin Huang",
+        "Chia-Kai Kuo",
+        "Yohan Liu",
+        "Jiajie Mei"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-28",
-      "abstract": "In a recent work [arXiv:2607.05487], we proposed a new framework for the computation of $α'$ corrections in string theory. The method, called $α'$-bootstrap, relies on an extended version of double field theory. It is highly efficient from a computational point of view, due to its iterative nature that is easy to implement on a computer. Here we optimize the prescription and push the computations up to order $α'^3$. Leaving aside the $ζ(3)$-corrections, we find all corrections in the $a$ and $b$",
+      "publishDate": "2026-12-29",
+      "abstract": "In this Letter, we study the momentum-space correlators of the scalar singlet in the three-dimensional free $O(N)$ vector model. We express these correlators as sums of scalar triangles whose coefficients make the cosmological triple cutting rule manifest, rendering the correlators triple-cut constructible. Consistency with single cuts uniquely fixes the higher-spin exchange kernel to be precisely that required by the spin-four Ward identity, thereby providing an on-shell avatar of higher-spin s",
       "keywords": [],
-      "arxivId": "2612.45383v1",
+      "arxivId": "2612.47181v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Bigger Polygons, Better Holography: Qudit Error-Correcting Codes from Graph States",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
       "authors": [
-        "Arjun D. Shettigar",
-        "Sourin Das"
+        "Yuxuan Wu",
+        "Gus Xia"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-28",
-      "abstract": "In the AdS/CFT correspondence, an operator at the centre of the bulk can be reconstructed from any connected region covering more than half of the boundary, wherever it lies. Perfect tensor-network models reproduce this only roughly. In the HaPPY code, the required fraction varies from $0.524$ to $0.724$ with the position of the region. Here we construct qudit holographic codes in which this fraction is less dependent on the position. The building blocks are absolutely maximally entangled (AME) ",
+      "publishDate": "2026-12-29",
+      "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive bias",
       "keywords": [],
-      "arxivId": "2612.45393v1",
+      "arxivId": "2612.47187v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Evo4D: Agentic Evolution of Seen &amp; Unseen 4D Worlds for Video Generation",
+      "title": "Bound states and non-Hermitian skin effects on ordinary lattice defects",
       "authors": [
-        "Shangzhe Di",
-        "Zeren Jiang",
-        "Junyu Xie",
-        "Dima Damen",
-        "Andrew Zisserman",
-        "Chuhan Zhang",
-        "Tengda Han"
+        "Aiden J. Mains",
+        "Jiaxin Zhong",
+        "Yun Jing",
+        "Bitan Roy"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-28",
-      "abstract": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past observations rather than modeling an underlying world, so unseen dynamics cannot progress coherently. We present Evo4D, an agentic framework that represents the world explicitly as an executable 4D scene program in Blender. Given",
+      "publishDate": "2026-12-29",
+      "abstract": "Crystalline defects are ubiquitous in real materials. Yet their role in non-Hermitian (NH) systems remains largely unexplored. Here, combining theoretical analysis with acoustic lattice-based experiments, we showcase that ordinary lattice defects can host both topological bound states and NH skin effects. We investigate five common defect configurations, namely vacancies, Schottky pairs, substitutions, interstitials, and Frenkel pairs, and uncover a remarkable localization phenomenon: the entire",
       "keywords": [],
-      "arxivId": "2612.45392v1",
+      "arxivId": "2612.47185v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "A Theory of Collective Communications",
+      "title": "Predictive Information Beyond Output Statistics",
       "authors": [
-        "Ryan Yang"
+        "Hon Wai Lau"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-28",
-      "abstract": "Collectives are core primitives for constructing distributed systems such as distributed machine learning systems. The importance of collectives has motivated a large number of studies, resulting in advances in both effective scheduling algorithms such as ring-based algorithms and high-performance implementation frameworks such as NCCL. In particular, the recent forests-based approaches apply graph-theory advances such as tree packing to establish optimal collective bandwidth for AllGather, maki",
-      "keywords": [
-        "machine learning"
-      ],
-      "arxivId": "2612.45381v1",
+      "publishDate": "2026-12-29",
+      "abstract": "In many physical systems, we can reduce our uncertainty about future observations by observing past outputs. This reduction is measured by the mutual information between past and future observations, known as predictive information. How much additional predictive information would we gain by recording the inputs alongside the outputs, and how much observation time could we save? We exhaustively enumerate transition structures in selected families of finite-state devices with independent inputs. ",
+      "keywords": [],
+      "arxivId": "2612.47184v1",
       "doi": "",
       "relevance": "medium"
     }
