@@ -1,97 +1,85 @@
 {
-  "lastUpdated": "2026-12-30",
+  "lastUpdated": "2026-12-31",
   "papers": [
     {
-      "title": "Wall Crossing and Refined Kontsevich-Soibelman Operator",
+      "title": "Exact Bounds Reveal Temperature Ambiguity in the Linear Response of Ising Ferromagnets",
       "authors": [
-        "Anindya Banerjee",
-        "Ranveer Kumar Singh"
+        "Jue Hou",
+        "Zhe-fei Yu"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-29",
-      "abstract": "In arxiv:2511.07521, a refinement of the Kontsevich-Soibelman operator was introduced for 4d $\\CN=2$ superconformal field theories which admit a source/sink chamber. The trace of the refinement was shown to correctly reproduce the Macdonald index for a large class of theories. In this paper, we propose a refinement in any chamber of a theory which admits a source/sink chamber. We show that it is invariant under crossing walls of marginal stability given that no BPS rays cross the half-plane in c",
+      "publishDate": "2026-12-30",
+      "abstract": "At a fixed exchange coupling, we find that two states of an Ising ferromagnet in different magnetic fields and temperatures can have identical uniform linear response matrices. In particular, for the square lattice, such pair of states exists uniquely for any sufficiently large temperature ratio. In the absence of a closed-form free energy for the Ising ferromagnet in a nonzero magnetic field, we obtain these results using rigorous, convergent closed-form upper and lower bounds on the free energ",
       "keywords": [],
-      "arxivId": "2612.47189v1",
+      "arxivId": "2612.49155v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Quantum Simulation of Heavy Element Chemistry with the X2C Hamiltonian",
+      "title": "Spacetime states, temporal entanglement and the Unruh effect",
       "authors": [
-        "Rishabh Bhardwaj",
-        "Cianan Conefrey-Shinozaki",
-        "Alexander Kunitsa",
-        "Diksha Dhawan",
-        "Torin F. Stetina",
-        "John Golden"
+        "L. Manzo",
+        "N. L. Diaz"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-29",
-      "abstract": "Quantum algorithms for chemistry have mostly targeted the nonrelativistic Coulomb Hamiltonian, which fails for heavy elements, where strong correlation and spin-orbit coupling require a nonperturbative treatment. The exact two-component (X2C) Hamiltonian captures relativistic effects but breaks $S^2$ and $S_z$ symmetry, requires complex-valued algebra, and reduces two-electron integral symmetry from eightfold to fourfold. These changes heavily penalize classical multireference solvers but add no",
+      "publishDate": "2026-12-30",
+      "abstract": "We study the Unruh effect through spacetime states, operators encoding quantum correlations across space and time. To this end, we first extend the recent framework of spacetime quantum mechanics from inertial to non-inertial observers, exploiting the fact that the spacetime quantization does not single out a preferred time direction. We then address the apparent obstruction posed by the Rindler horizon through two complementary constructions. First, we consider a spacetime state defined on a st",
       "keywords": [],
-      "arxivId": "2612.47183v1",
+      "arxivId": "2612.49144v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Higher-Spin Holography from $n$-gon Triangulation",
+      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
       "authors": [
-        "Yu-tin Huang",
-        "Chia-Kai Kuo",
-        "Yohan Liu",
-        "Jiajie Mei"
+        "Jhojan Asdrubal Orozco Mompotes",
+        "Andres Felipe Muñoz Prado",
+        "Daniela Andrea Diaz Medina",
+        "Carlos Hernan Tobar Arteaga"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-29",
-      "abstract": "In this Letter, we study the momentum-space correlators of the scalar singlet in the three-dimensional free $O(N)$ vector model. We express these correlators as sums of scalar triangles whose coefficients make the cosmological triple cutting rule manifest, rendering the correlators triple-cut constructible. Consistency with single cuts uniquely fixes the higher-spin exchange kernel to be precisely that required by the spin-four Ward identity, thereby providing an on-shell avatar of higher-spin s",
+      "publishDate": "2026-12-30",
+      "abstract": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and st",
       "keywords": [],
-      "arxivId": "2612.47181v1",
+      "arxivId": "2612.49141v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption",
       "authors": [
-        "Yuxuan Wu",
-        "Gus Xia"
+        "Antonio Guimarães",
+        "Chunlei Li",
+        "Pierrick Méaux"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-29",
-      "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive functions best suited to these representations may differ considerably in their structure and inductive bias",
+      "publishDate": "2026-12-30",
+      "abstract": "Hybrid Homomorphic Encryption (HHE) combines fully homomorphic encryption with a symmetric primitive to reduce client-side overhead in privacy-preserving computation. The homomorphic evaluation of the symmetric primitive is a fundamental cost that directly impacts transciphering latency and throughput. While recent works have revisited standard ciphers such as AES under modern FHE schemes, dedicated HHE-oriented designs remain significantly faster.\n  We introduce Simplicity, a new stream cipher ",
       "keywords": [],
-      "arxivId": "2612.47187v1",
+      "arxivId": "2612.49159v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Bound states and non-Hermitian skin effects on ordinary lattice defects",
+      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
       "authors": [
-        "Aiden J. Mains",
-        "Jiaxin Zhong",
-        "Yun Jing",
-        "Bitan Roy"
+        "Mu Nan",
+        "Changmin Chen",
+        "Chenghan Xie",
+        "Yujie Sun",
+        "Yiheng Zhang",
+        "Chunfeng Song",
+        "Michael Häusser",
+        "Zhiguo Zhang"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-29",
-      "abstract": "Crystalline defects are ubiquitous in real materials. Yet their role in non-Hermitian (NH) systems remains largely unexplored. Here, combining theoretical analysis with acoustic lattice-based experiments, we showcase that ordinary lattice defects can host both topological bound states and NH skin effects. We investigate five common defect configurations, namely vacancies, Schottky pairs, substitutions, interstitials, and Frenkel pairs, and uncover a remarkable localization phenomenon: the entire",
+      "publishDate": "2026-12-30",
+      "abstract": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA ada",
       "keywords": [],
-      "arxivId": "2612.47185v1",
-      "doi": "",
-      "relevance": "medium"
-    },
-    {
-      "title": "Predictive Information Beyond Output Statistics",
-      "authors": [
-        "Hon Wai Lau"
-      ],
-      "journal": "arXiv",
-      "publishDate": "2026-12-29",
-      "abstract": "In many physical systems, we can reduce our uncertainty about future observations by observing past outputs. This reduction is measured by the mutual information between past and future observations, known as predictive information. How much additional predictive information would we gain by recording the inputs alongside the outputs, and how much observation time could we save? We exhaustively enumerate transition structures in selected families of finite-state devices with independent inputs. ",
-      "keywords": [],
-      "arxivId": "2612.47184v1",
+      "arxivId": "2612.49156v1",
       "doi": "",
       "relevance": "medium"
     }
   ],
-  "totalCount": 6
+  "totalCount": 5
 }
