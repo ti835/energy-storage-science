@@ -1,82 +1,82 @@
 {
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "papers": [
     {
-      "title": "Exact Bounds Reveal Temperature Ambiguity in the Linear Response of Ising Ferromagnets",
+      "title": "A generative algorithm for atomically heterogeneous materials",
       "authors": [
-        "Jue Hou",
-        "Zhe-fei Yu"
+        "Kamil Iwanowski",
+        "Michele Simoncelli"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-30",
-      "abstract": "At a fixed exchange coupling, we find that two states of an Ising ferromagnet in different magnetic fields and temperatures can have identical uniform linear response matrices. In particular, for the square lattice, such pair of states exists uniquely for any sufficiently large temperature ratio. In the absence of a closed-form free energy for the Ising ferromagnet in a nonzero magnetic field, we obtain these results using rigorous, convergent closed-form upper and lower bounds on the free energ",
+      "publishDate": "2026-12-31",
+      "abstract": "Technologies ranging from quantum information processing to thermal insulation rely on functional materials that are heterogeneous at the atomic or nanometric scale. Quantitatively simulating their structures is a long-standing challenge because the timescales accessible to molecular dynamics are orders of magnitude shorter than experimental relaxation times, while generative diffusion models require extensive training and offer limited direct control over synthesis and growth conditions. Here, ",
       "keywords": [],
-      "arxivId": "2612.49155v1",
+      "arxivId": "2612.51200v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Spacetime states, temporal entanglement and the Unruh effect",
+      "title": "Spherical reduction of five-dimensional Chern-Simons gravity with torsion: black holes, cosmology, and semiclassical backreaction",
       "authors": [
-        "L. Manzo",
-        "N. L. Diaz"
+        "Stefan Đorđ ević",
+        "Dušan Đorđ ević"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-30",
-      "abstract": "We study the Unruh effect through spacetime states, operators encoding quantum correlations across space and time. To this end, we first extend the recent framework of spacetime quantum mechanics from inertial to non-inertial observers, exploiting the fact that the spacetime quantization does not single out a preferred time direction. We then address the apparent obstruction posed by the Rindler horizon through two complementary constructions. First, we consider a spacetime state defined on a st",
+      "publishDate": "2026-12-31",
+      "abstract": "We perform a spherical reduction of five-dimensional $SO(4,2)$ Chern-Simons gravity on the three-sphere, treating the vielbein and spin connection as independent fields. In the resulting two-dimensional dilaton theory, axial torsion on the symmetry spheres can remain nonzero when the two-dimensional contorsion vanishes. We classify vacuum solutions admitting a Killing vector and identify the branch containing BTZ-type black holes. We derive the null-shell junction conditions and apply them to BT",
       "keywords": [],
-      "arxivId": "2612.49144v1",
+      "arxivId": "2612.51198v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+      "title": "Deformations of $\\mathcal{N}=2$ JT Gravity: Black Holes, the Index, and Defects",
       "authors": [
-        "Jhojan Asdrubal Orozco Mompotes",
-        "Andres Felipe Muñoz Prado",
-        "Daniela Andrea Diaz Medina",
-        "Carlos Hernan Tobar Arteaga"
+        "Matthew Heydeman"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-30",
-      "abstract": "Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representations, including 3D Gaussian Splatting and its dynamic extensions, provide high visual quality and real-time rendering capabilities, but their deployment over mobile networks remains constrained by large data volumes, reconstruction complexity,and st",
+      "publishDate": "2026-12-31",
+      "abstract": "We study two-dimensional $\\mathcal{N}=2$ dilaton supergravity with a general superpotential $\\mathcal{W}$, the supersymmetric counterpart of JT gravity with a deformed dilaton potential. The semi-classical disk partition function is the extremum of a simple function of $\\mathcal{W}$, and describes the thermodynamics of a near-BPS black hole. With supersymmetric boundary conditions, the partition function has supersymmetric saddle points at the zeros of $\\mathcal{W}$, generically at non-zero temp",
       "keywords": [],
-      "arxivId": "2612.49141v1",
+      "arxivId": "2612.51188v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "Simplicity: A Filtered LFSR Stream Cipher for Hybrid Homomorphic Encryption",
+      "title": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
       "authors": [
-        "Antonio Guimarães",
-        "Chunlei Li",
-        "Pierrick Méaux"
+        "Gyeongrak Choe",
+        "Yeonsoo Park",
+        "Jeonghwa Heo",
+        "Jonguk Cheon",
+        "H. Jin Kim",
+        "Youngseok Jang"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-30",
-      "abstract": "Hybrid Homomorphic Encryption (HHE) combines fully homomorphic encryption with a symmetric primitive to reduce client-side overhead in privacy-preserving computation. The homomorphic evaluation of the symmetric primitive is a fundamental cost that directly impacts transciphering latency and throughput. While recent works have revisited standard ciphers such as AES under modern FHE schemes, dedicated HHE-oriented designs remain significantly faster.\n  We introduce Simplicity, a new stream cipher ",
+      "publishDate": "2026-12-31",
+      "abstract": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea is to preserve observed surfaces while completing unseen regions consistently with their surroundings",
       "keywords": [],
-      "arxivId": "2612.49159v1",
+      "arxivId": "2612.51199v1",
       "doi": "",
       "relevance": "medium"
     },
     {
-      "title": "In-context calibration enables universal motor decoding across individuals, tasks and species",
+      "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
       "authors": [
-        "Mu Nan",
-        "Changmin Chen",
-        "Chenghan Xie",
-        "Yujie Sun",
-        "Yiheng Zhang",
-        "Chunfeng Song",
-        "Michael Häusser",
-        "Zhiguo Zhang"
+        "Samarth Raina",
+        "Vidhi Bhutani",
+        "Raj Milind Taware",
+        "Kartik Garg",
+        "Amit Dhanda",
+        "Vinija Jain",
+        "Aman Chadha",
+        "Amitava Das"
       ],
       "journal": "arXiv",
-      "publishDate": "2026-12-30",
-      "abstract": "Motor decoders translate brain activity into movement, yet recorded neural populations rarely share a fixed correspondence across individuals or remain stable over time. As a result, even large pretrained motor decoders require fine-tuning or new unit embeddings whenever a subject, task or session changes. Here we introduce PANEA, a motor decoder that generalizes to novel brains across species without fine-tuning. By combining in-context estimation with population functional inversion, PANEA ada",
+      "publishDate": "2026-12-31",
+      "abstract": "Language models are increasingly deployed as agents that interact with other agents, raising the possibility that information from prior interactions may shape subsequent behavior. We investigate whether a minimal amount of inter-agent context is sufficient to produce such effects. We use evaluation as a controlled behavioral probe: responses generated by a 7B instruction-tuned model are held fixed and evaluated by four open-weight scorer models ranging from 8B to 32B parameters. Across conditio",
       "keywords": [],
-      "arxivId": "2612.49156v1",
+      "arxivId": "2612.51184v1",
       "doi": "",
       "relevance": "medium"
     }
